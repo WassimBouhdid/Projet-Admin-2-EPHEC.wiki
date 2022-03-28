@@ -7,7 +7,7 @@
 * [[Sécurisation du service A]]
 
 # Mail 
-* [[Analyse Mail]]
+* [Analyse Mail](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/wiki/Analyse-Mail)
 * Etat des configurations du service B
 * Documentation du service B
 * Sécurisation du service B
