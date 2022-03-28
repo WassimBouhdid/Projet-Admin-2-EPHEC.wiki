@@ -9,3 +9,8 @@ L'enrtreprise doit disposer de trois types d'adresse mail.
 * Sendmail : Lent, maintenance assez complexe en comparaison à Postfix.
 * Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec commme but premier la sécuité. Simple à utiliser et à configurer
 
+### Sources
+* https://fr.wikipedia.org/wiki/Postfix
+* https://doc.ubuntu-fr.org/postfix
+* https://fr.wikipedia.org/wiki/Sendmail
+* https://fr.wikipedia.org/wiki/Dovecot
