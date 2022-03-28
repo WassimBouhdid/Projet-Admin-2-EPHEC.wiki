@@ -2,21 +2,33 @@
 
 # DNS
 * [[Analyse DNS]]
-* [[Etat des configurations du service A]]
-* [[Documentation du service A]]
-* [[Sécurisation du service A]]
+* [[Configuration DNS]]
+* [[Documentation DNS]]
+* [[Sécurisation DNS]]
+
+# WEB
+* [[Analyse web]]
+* [[Sécurisation web]]
+* [[Sécurisation web]]
+* [[Sécurisation web]]
 
 # Mail 
-* [Analyse Mail](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/wiki/Analyse-Mail)
-* Etat des configurations du service B
-* Documentation du service B
-* Sécurisation du service B
+* [[Analyse Mail]]
+* [[config Mail]]
+* [[Documentation Mail]]
+* [[Sécurisation Mail]]
 
-# Mail 
-* [Analyse Mail](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/wiki/Analyse-Mail)
-* Etat des configurations du service B
-* Documentation du service B
-* Sécurisation du service B
+# Services Internes
+* [[Analyse Services Internes]]
+* [[config Services Internes]]
+* [[Documentation Services Internes]]
+* [[Sécurisation Services Internes]]
+
+# VoIP
+* [[Analyse VoIP]]
+* [[config VoIP]]
+* [[Documentation VoIP]]
+* [[Sécurisation VoIP]]
 
 # Prototype
 
