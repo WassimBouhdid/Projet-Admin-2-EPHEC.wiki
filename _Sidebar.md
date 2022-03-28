@@ -7,7 +7,7 @@
 * [[Sécurisation du service A]]
 
 # Mail 
-* Analyse service B
+* [[Analyse Mail]]
 * Etat des configurations du service B
 * Documentation du service B
 * Sécurisation du service B
