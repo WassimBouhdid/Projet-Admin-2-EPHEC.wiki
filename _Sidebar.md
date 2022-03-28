@@ -8,8 +8,8 @@
 
 # WEB
 * [[Analyse web]]
-* [[Sécurisation web]]
-* [[Sécurisation web]]
+* [[Configuration web]]
+* [[Documentation web]]
 * [[Sécurisation web]]
 
 # Mail 
