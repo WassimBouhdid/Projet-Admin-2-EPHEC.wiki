@@ -14,19 +14,19 @@
 
 # Mail 
 * [[Analyse Mail]]
-* [[config Mail]]
+* [[Configuration Mail]]
 * [[Documentation Mail]]
 * [[Sécurisation Mail]]
 
 # Services Internes
 * [[Analyse Services Internes]]
-* [[config Services Internes]]
+* [[Configuration Services Internes]]
 * [[Documentation Services Internes]]
 * [[Sécurisation Services Internes]]
 
 # VoIP
 * [[Analyse VoIP]]
-* [[config VoIP]]
+* [[Configuration VoIP]]
 * [[Documentation VoIP]]
 * [[Sécurisation VoIP]]
 
