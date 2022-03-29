@@ -1,29 +1,25 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
-
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+Les clients doivent être capable d'acceder à internet mais aussi au services internet et externe. Pour cela il faut fournir un service dns et donc créer un SOA externe,interne et un resolveur.
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
 
 ## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+- A. Bind9 : 
+- B. DNSmasq : 
+- C. PowerDNS : 
+- D. Unbound : 
 
 
-## Comparatif (non finalisé)
+## Comparatif
 
 | Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
 |---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| Bind9    |   	|   	|   	|   	|
+|DNSmasq |   	|   	|   	|   	|
+| PowerDNS|   	|   	|   	|   	|
+| Unbound |   	|   	|   	|   	|
 
 
 ## Choix, descriptif précis et justification de la solution
