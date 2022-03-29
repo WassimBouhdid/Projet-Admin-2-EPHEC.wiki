@@ -16,7 +16,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 | **Analyse**  | Wassim (2*)  | Wassim (3*)  |  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
 | **Configuration**  | Wassim (2*)  |   |   |   | Wassim (3*)  |   |
 | **Documentation**  | Wassim (2*)  |   |  Wassim (3*) |   |   |   |
-| **Sécurisation**  |   |   |   |  Wassim (3*)  | Wassim (3*)  |   |
+| **Sécurisation**  |   |   |   |  Wassim (3*)  | Wassim (2*)  |   |
 
 
 ## Plan de travail
