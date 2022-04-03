@@ -6,11 +6,14 @@ Ces adresses mail sont :
 * nom.prenom@wodytoys.be, une adresse par employé, accessible depuis n'importe où.
 
 # Identification et comparaison des solutions possibles
-* Postfix : transfert de mail via SMTP, un des plus utilisé et est le serveur de messagerie par défaut sur plusiseurs systè§mes Unix. 
-* Sendmail : Lent, maintenance assez complexe en comparaison à Postfix.
-* Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec commme but premier la sécuité. Simple à utiliser et à configurer
+* A. Postfix : transfert de mail via SMTP, un des plus utilisé et est le serveur de messagerie par défaut sur plusiseurs systèmes Unix. 
+* B. Sendmail : Lent, maintenance assez complexe en comparaison à Postfix.
+* C. Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec pour but premier la sécuité. Simple à utiliser et à configurer
+
+# Comparatif (non finalisé)
 
 # Choix, descriptif précis et justification de la solution
-* A compléter
+* Nous avons chois de travailler avec Postfix pour son haut niveau de performance qui garantira au client un résultat optimal. Postfix à également l'avantage de permettre une forte sécurisation garantissant au client une bonne fiabilité du système.
+Postfix ne prenant en charge que le protocole SMTP, nous implémenteront Dovecot pour les protocoles IMAP et POP3.
 # Eléments de configuration
 * A compléter
