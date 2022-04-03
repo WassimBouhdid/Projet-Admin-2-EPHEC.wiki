@@ -11,6 +11,13 @@ Ces adresses mail sont :
 * C. Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec pour but premier la sécuité. Simple à utiliser et à configurer
 
 # Comparatif (non finalisé)
+| Solution |Prix par an  	|Protocole|  Backup 	|   Autre	|
+|---   |---	|---	|---	|---	|
+| Postfix|   Gratuit |   	SMTP |   	|   	|
+|Sendmail|  Gratuit  	|   	SMTP |   	|   	|
+| Dovecot|   Gratuit 	|   	IMAP POP3|   	|   	|
+
+
 
 # Choix, descriptif précis et justification de la solution
 * Nous avons chois de travailler avec Postfix pour son haut niveau de performance qui garantira au client un résultat optimal. Postfix à également l'avantage de permettre une forte sécurisation garantissant au client une bonne fiabilité du système.
