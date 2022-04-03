@@ -4,14 +4,14 @@ En interne l'entreprise doit également avoir un service VoIP comprenant, un pos
 Une boîte vocale doit être mise à disposition des employé.
 
 # Identification et comparaison des solutions possibles
-* A Asterisk spécialement pour système Unix
-* B 
+* A. Asterisk spécialement pour système Unix
+* B. Elastix 
 
 # Comparatif (non finalisé)
 | Solution |Prix par an  	|OS|  Avantages|   Inconvénients|
 |---   |---	|---	|---	|---	|
 | Asterisk |   Gratuit |   	Linux|   Très bonne sécurité, Documentation disponible pour la configuration	|   Ne prends que le protocole SMTP en charge	|
-|Sendmail|  Gratuit  	|   	Linux|   Configuration aisé	|   Niveau de sécurité faible	|
+|Elastix |  Gratuit  	|   	Linux|   Réduit les coups car exploite entièrement le réseau internet de l'entreprise Flexible évoluie rapidement	|   Niveau de sécurité faible	|
 | Dovecot|   Gratuit 	|   	IMAP POP3|   Axé sur la sécurité	|   Nécéssite l'installation de Postfix au préalable	|
 
 ## Choix et justification d'une solution
