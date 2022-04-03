@@ -1,16 +1,12 @@
-# Analyse du service [Nom service]
-
-Responsable : [nom de l'étudiant]
-
-Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
-
 ## Besoins techniques 
-
-Au départ du cahier des charges, lister les éléments qu'il faudra mettre en place (ex : serveur de fichier, base de données, ...).  Ces éléments doivent être génériques et ne pas encore identifier de solution précise (par ex.  ne pas mentionner à ce stade que vous allez déployer une DB MySQL) 
+L'entreprise doit pouvoir être joignable en VoIP depuis l'extérieur et être redirigé vers le secrétariat. 
+En interne l'entreprise doit également avoir un service VoIP comprenant, un poste pour les ouvrier dans l'atelier et le hangar service interne uniquement. Le secrétariat dispose d'un softphone pour contacter aussi bien en interne qu'externe. Les comptables ont tout les deux un poste avec le même numéro, ils peuvent joindre n'importe qui en interne sauf le directeur. Les commerciaux doivent pouvoir joindre tout le monde sauf le directeur et pouvoir téléphoner depuis leur smartphone en déplacement. La Direction qui doit pouvoir joindre tout le monde ainsi que l'extérieur, il ne peut pas être joignable directement sans passer par le secrétariat.
+Une boîte vocale doit être mise à disposition des employé.
 
 ## Identification et comparaison des solutions possibles
+* A Asterisk spécialement pour système Unix
+* B 
 
-Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
 
 ## Choix et justification d'une solution
 
