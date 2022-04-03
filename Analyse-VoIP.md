@@ -10,7 +10,7 @@ Une boîte vocale doit être mise à disposition des employé.
 # Comparatif (non finalisé)
 | Solution |Prix par an  	|OS|  Avantages|   Inconvénients|
 |---   |---	|---	|---	|---	|
-| Asterisk |   Gratuit |   	Linux|  	|   Ne prends que le protocole SMTP en charge	|
+| Asterisk |   Gratuit |   	Linux|  	|   	|
 |Elastix |  Gratuit  	|   	Linux|   Réduit les coups car exploite entièrement le réseau internet de l'entreprise Flexible évoluie rapidement	|   
 
 
