@@ -1,4 +1,4 @@
-### Besoin techniques
+# Besoin techniques
 L'entreprise doit disposer de trois types d'adresse mail.
 * contact@wodytoys.be, redirigé vers le secrétariat.
 * b2b@wodytoys.be, redirigé vers les commerciaux.
