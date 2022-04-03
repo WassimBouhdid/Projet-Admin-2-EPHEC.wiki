@@ -23,4 +23,12 @@ Ces adresses mail sont :
 * Nous avons chois de travailler avec Postfix pour son haut niveau de performance qui garantira au client un résultat optimal. Postfix à également l'avantage de permettre une forte sécurisation garantissant au client une bonne fiabilité du système.
 Postfix ne prenant en charge que le protocole SMTP, nous implémenteront Dovecot pour les protocoles IMAP et POP3.
 # Eléments de configuration
-* A compléter
+Pour installer la solution, voici les étapes qu'il faudra suivre : 
+
+- [x] Disposer d'un serveur DNS
+- [ ] Ajouter un ressource record MX pour le service mail
+- [ ] Installer et configurer Postfix
+- [ ] Installer et configurer Dovecot
+- [ ] Créer les différents adresse mail 
+- [ ] Envoyer/Recevoir des mail en interne
+- [ ] Envoyer/Recevoir des mails vers l'extérieur
