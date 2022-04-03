@@ -5,34 +5,24 @@ Une boîte vocale doit être mise à disposition des employé.
 
 # Identification et comparaison des solutions possibles
 * A. Asterisk spécialement pour système Unix
-* B. Elastix 
+* B. Elastix nombreuse fonctionnalité disponible
 
 # Comparatif (non finalisé)
 | Solution |Prix par an  	|OS|  Avantages|   Inconvénients|
 |---   |---	|---	|---	|---	|
-| Asterisk |   Gratuit |   	Linux|   Très bonne sécurité, Documentation disponible pour la configuration	|   Ne prends que le protocole SMTP en charge	|
-|Elastix |  Gratuit  	|   	Linux|   Réduit les coups car exploite entièrement le réseau internet de l'entreprise Flexible évoluie rapidement	|   Niveau de sécurité faible	|
-| Dovecot|   Gratuit 	|   	IMAP POP3|   Axé sur la sécurité	|   Nécéssite l'installation de Postfix au préalable	|
-
-## Choix et justification d'une solution
-
-Parmi les candidats identifiés plus haut, présenter celui qui a été choisi.  Indiquez quels éléments ont permis de sélectionner cette solution particulière, et mettez en avant en quoi elle convient spécifiquement au besoin client.  
-
-## Schéma du réseau WoodyToys
-
-<Lien permettant l'affichage du schéma global>
-
-Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
+| Asterisk |   Gratuit |   	Linux|  	|   Ne prends que le protocole SMTP en charge	|
+|Elastix |  Gratuit  	|   	Linux|   Réduit les coups car exploite entièrement le réseau internet de l'entreprise Flexible évoluie rapidement	|   
 
 
-## Liste des tâches
+# Choix et justification d'une solution
 
-Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
+* A compléter Asterisk ou Elastix
 
-Ex : 
+# Element de configuration
 
-- [] Installer le serveur, 
-- [] Limiter les requêtes aux clients internes
-- [] Ecrire le fichier de zone
-- [] Connecter la base de données au serveur web
-- [] ... 
+- [] Installer et configurer le service VoIP
+- [] faire une table d'adressage
+- [] Passer un appel en interne
+- [] Mettre en place la redirection
+- [] Bloquer l'appel vers certains numéro
+- [] Emettre et recevoir des appels de l'extérieur
