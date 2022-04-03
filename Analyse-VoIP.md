@@ -1,12 +1,18 @@
-## Besoins techniques 
+# Besoins techniques 
 L'entreprise doit pouvoir être joignable en VoIP depuis l'extérieur et être redirigé vers le secrétariat. 
 En interne l'entreprise doit également avoir un service VoIP comprenant, un poste pour les ouvrier dans l'atelier et le hangar service interne uniquement. Le secrétariat dispose d'un softphone pour contacter aussi bien en interne qu'externe. Les comptables ont tout les deux un poste avec le même numéro, ils peuvent joindre n'importe qui en interne sauf le directeur. Les commerciaux doivent pouvoir joindre tout le monde sauf le directeur et pouvoir téléphoner depuis leur smartphone en déplacement. La Direction qui doit pouvoir joindre tout le monde ainsi que l'extérieur, il ne peut pas être joignable directement sans passer par le secrétariat.
 Une boîte vocale doit être mise à disposition des employé.
 
-## Identification et comparaison des solutions possibles
+# Identification et comparaison des solutions possibles
 * A Asterisk spécialement pour système Unix
 * B 
 
+# Comparatif (non finalisé)
+| Solution |Prix par an  	|OS|  Avantages|   Inconvénients|
+|---   |---	|---	|---	|---	|
+| Asterisk |   Gratuit |   	Linux|   Très bonne sécurité, Documentation disponible pour la configuration	|   Ne prends que le protocole SMTP en charge	|
+|Sendmail|  Gratuit  	|   	Linux|   Configuration aisé	|   Niveau de sécurité faible	|
+| Dovecot|   Gratuit 	|   	IMAP POP3|   Axé sur la sécurité	|   Nécéssite l'installation de Postfix au préalable	|
 
 ## Choix et justification d'une solution
 
