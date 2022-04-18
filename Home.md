@@ -30,8 +30,8 @@ Aurelle Awountsa
 | S5  | Configuration DNS   |
 | S6  |  |
 | S7  |   |
-| S8  |   |
-| S9  |   |
+| S8  | Analyse services DNS,WEB,MAIL,VOIP  |
+| S9  |  Documentation DNS + config VOIP, WEB |
 | S10  |   |
 | S11  |   |
 | S12  |   |
