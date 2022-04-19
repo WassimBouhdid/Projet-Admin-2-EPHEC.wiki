@@ -17,7 +17,7 @@ Francois Temmerman
 |---|---|---|---|---|---|---|
 | **Analyse**  | Wassim (2*)  | Wassim (3*)  |  | Francois(3*) | Francois (2*)  |   |
 | **Configuration**  | Wassim (2*)  | Francois (2*)  |   |  Francois (3*) | Wassim (3*)  |   |
-| **Documentation**  |  | Wassim (2*)   |   |   | Wassim (3*)  |   |
+| **Documentation**  |  Francois (2*)| Wassim (2*)   |  | Francois (3*)  | Wassim (3*)  |   |
 | **Sécurisation**  |  Francois (2*) | Francois (3*)  |   |  Wassim (3*)  | Wassim (2*)  |   |
 
 
