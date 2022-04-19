@@ -28,5 +28,7 @@ Une boîte vocale doit être mise à disposition des employé.
 - [] Emettre et recevoir des appels de l'extérieur
 
 Sources:
-*TODO
-https://wikimemoires.net/2011/03/etude-comparative-des-plateformes-voip-et-asterisk/ 
+
+* https://wikimemoires.net/2011/03/etude-comparative-des-plateformes-voip-et-asterisk/ 
+* https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
+* https://en.wikipedia.org/wiki/Elastix
