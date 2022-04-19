@@ -14,12 +14,12 @@ Notre client Woody toys a besoin du déploiement d'un DNS externe qui permettra 
 
 ## Comparatif
 
-| Solution |gratuit	|Recursion	|  Authoritaire 	|   DNSSEC	|
-|---   |---	|---	|---	|---	|
-| Bind9    |  gratuit 	|   V	|   V	|   V	|
-|DNSmasq |  gratuit 	|   X	|   +/-	|   V	|
-| PowerDNS|  gratuit 	|   V	|   V	|   V	|
-| Unbound |   gratuit	|   V	|   +/-	|   V	|
+| Solution |gratuit	|Recursion	|  Authoritaire 	|   DNSSEC	|   Rôle	|
+|---   |---	|---	|---	|---	|---	|
+| Bind9    |  gratuit 	|   V	|   V	|   V	|SOA externe, SOA interne, Résolveur|
+|DNSmasq |  gratuit 	|   X	|   +/-	|   V	|Résolveur seulement|
+| PowerDNS|  gratuit 	|   V	|   V	|   V	|SOA interne, SOA externe|
+| Unbound |   gratuit	|   V	|   +/-	|   V	|SOA externe, SOA interne, Résolveur|
 
 
 ## Choix, descriptif précis et justification de la solution
