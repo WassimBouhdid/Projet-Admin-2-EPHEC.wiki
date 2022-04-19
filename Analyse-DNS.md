@@ -6,7 +6,7 @@ Notre client Woody toys a besoin du déploiement d'un DNS externe qui permettra 
 
 
 ## Descriptif des solutions possibles
-- A. Bind9
+- A. Bind9 [CHOIX]
 - B. DNSmasq
 - C. PowerDNS
 - D. Unbound
