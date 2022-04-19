@@ -1,6 +1,6 @@
 # Besoins techniques
 
-Les clients doivent être capable d'acceder à internet mais aussi au services internet et externe. Pour cela il faut fournir un service dns et donc créer un SOA externe,interne et un resolveur.
+Notre client Woody toys a besoin du déploiement d'un DNS externe qui permettra de répondre aux requêtes de résolution internet externe sur des éléments du réseau qui peuvent être accessible par l'extérieur ( serveur WEB,VOIP, MAIL,...)
 
 # Identification et comparaison des solutions possibles
 
@@ -16,10 +16,10 @@ Les clients doivent être capable d'acceder à internet mais aussi au services i
 
 | Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
 |---   |---	|---	|---	|---	|
-| Bind9    |   	|   	|   	|   	|
-|DNSmasq |   	|   	|   	|   	|
-| PowerDNS|   	|   	|   	|   	|
-| Unbound |   	|   	|   	|   	|
+| Bind9    |  gratuit 	|   	|   	|   	|
+|DNSmasq |  gratuit 	|   	|   	|   	|
+| PowerDNS|  gratuit 	|   	|   	|   	|
+| Unbound |   gratuit	|   	|   	|   	|
 
 
 ## Choix, descriptif précis et justification de la solution
@@ -31,9 +31,17 @@ Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> 
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+- [x] Installer Bind9
+- [x] modification du fichier de configuration named.conf en y ajoutant les paramètres adéquat et une zone MES-A1
+- [ ] Création du fichier de zone
+- [ ] ajouter les RR de notres zones ( A, AAAA, CNAME, NS, MX, SRV )
+- [ ] Lancer Bind9
+- [ ] Tester la configuration via la commande dig @<ip d'un ns> <nom qu'on veut résoudre>
+Exemple : dig @8.8.8.8 www.MES-A1.ephec-ti.be
+
+## Source
+
+* Wikipedia contributors. (2022, 11 avril). Comparison of DNS server software. Wikipedia. https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
+* TinyDNS.org. (2017, 18 septembre). Compare The Different DNS Servers : Which One Is Right For You ? | TinyDNS.org. TinyDNS. https://tinydns.org/compare-different-dns-servers/
+* Kibet Jhon. (2021, 22 septembre). Bind vs dnsmasq vs PowerDNS vs Unbound. Computingforgeeks. Consulté le 10 avril 2022, à l’adresse https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
 
