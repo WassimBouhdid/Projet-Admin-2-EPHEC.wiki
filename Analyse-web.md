@@ -20,26 +20,20 @@ Responsable : Bouhdid Wassim
 
 ## Choix et justification d'une solution
 
-Parmi les candidats identifiés plus haut, présenter celui qui a été choisi.  Indiquez quels éléments ont permis de sélectionner cette solution particulière, et mettez en avant en quoi elle convient spécifiquement au besoin client.  
-
-## Schéma du réseau WoodyToys
-
-<Lien permettant l'affichage du schéma global>
-
-Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
+Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet très bien le déploiement de site static et dynamique. Contrairement a Nginx qui gère le static mais au niveau du dynamique il a besoin d'un processus externe(php-fpm).
 
 
 ## Liste des tâches
 
-Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
-
-Ex : 
-
-- [] Installer le serveur, 
-- [] Limiter les requêtes aux clients internes
-- [] Ecrire le fichier de zone
-- [] Connecter la base de données au serveur web
-- [] ... 
+- [x] Installation Apache
+- [x] configuration du server pour le site virine www.woodytoys.be
+- [ ] tester le site en allant a l'url www.MES-A1.ephec-ti.be
+- [ ] configuration du server pour le site b2b  b2b.woodytoys.be
+- [ ] installation MySQL
+- [ ] configuration MySQL
+- [ ] configuration de l'utilisation du php pour le backend du site b2b
+- [ ] tester le site en allant a l'url b2b.MES-A1.ephec-ti.be
+- [ ] Ajout d'un certificat ssl sur les deux sites
 
 Sources:
 
