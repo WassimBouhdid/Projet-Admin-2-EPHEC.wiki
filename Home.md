@@ -7,7 +7,6 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 * Membres du groupe
 Bouhdid Wassim
 Francois Temmermans
-Aurelle Awountsa
 * Lien vers le Docker Hub
 
 ## Répartition des tâches
