@@ -6,25 +6,30 @@ Notre client Woody toys a besoin du déploiement d'un DNS externe qui permettra 
 
 
 ## Descriptif des solutions possibles
-- A. Bind9 : 
-- B. DNSmasq : 
-- C. PowerDNS : 
-- D. Unbound : 
+- A. Bind9
+- B. DNSmasq
+- C. PowerDNS
+- D. Unbound
 
 
 ## Comparatif
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
+| Solution |gratuit	|Recursion	|  Authoritaire 	|   DNSSEC	|
 |---   |---	|---	|---	|---	|
-| Bind9    |  gratuit 	|   	|   	|   	|
-|DNSmasq |  gratuit 	|   	|   	|   	|
-| PowerDNS|  gratuit 	|   	|   	|   	|
-| Unbound |   gratuit	|   	|   	|   	|
+| Bind9    |  gratuit 	|   V	|   V	|   V	|
+|DNSmasq |  gratuit 	|   X	|   +/-	|   V	|
+| PowerDNS|  gratuit 	|   V	|   V	|   V	|
+| Unbound |   gratuit	|   V	|   +/-	|   V	|
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Nous décidons donc après notre analyse d'utiliser Bind9.
+
+* Permet la récursion et la création de server de nom authoritaire.
+* Permet la récursion et l'itération.
+* Bind9 permet d'utiliser DNSSEC qi est un renforcement de la sécurisation du DNS via une authentification par signatures numériques.
+* Complèts qui peut s'adapter a tout projet.
 
 
 ## Eléments de configuration
