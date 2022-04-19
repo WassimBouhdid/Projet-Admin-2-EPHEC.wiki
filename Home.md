@@ -16,8 +16,8 @@ Aurelle Awountsa
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Wassim (2*)  | Wassim (3*)  |  |   |   |   |
-| **Configuration**  | Wassim (2*)  |   |   |   | Wassim (3*)  |   |
+| **Analyse**  | Wassim (2*)  | Wassim (3*)  |  | Francois | Francois  | <nom étudiant>  |
+| **Configuration**  | Wassim (2*)  |   |   |  Francois | Wassim (3*)  |   |
 | **Documentation**  |  | Wassim (2*)   |   |   | Wassim (3*)  |   |
 | **Sécurisation**  |   |   |   |  Wassim (3*)  | Wassim (2*)  |   |
 
