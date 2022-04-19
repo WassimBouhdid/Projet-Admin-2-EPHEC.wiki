@@ -16,7 +16,7 @@ Une boîte vocale doit être mise à disposition des employé.
 
 # Choix et justification d'une solution
 
-* A compléter Asterisk ou Elastix
+* Asterisk pour sa gratuité [A compléter]
 
 # Element de configuration
 
@@ -26,3 +26,6 @@ Une boîte vocale doit être mise à disposition des employé.
 - [] Mettre en place la redirection
 - [] Bloquer l'appel vers certains numéro
 - [] Emettre et recevoir des appels de l'extérieur
+
+Sources:
+*TODO
