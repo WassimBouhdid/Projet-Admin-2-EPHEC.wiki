@@ -1,14 +1,15 @@
-# Analyse du service [Nom service]
+# Analyse du service Web
 
-Responsable : [nom de l'étudiant]
-
-Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
+Responsable : Bouhdid Wassim
 
 ## Besoins techniques 
 
-Au départ du cahier des charges, lister les éléments qu'il faudra mettre en place (ex : serveur de fichier, base de données, ...).  Ces éléments doivent être génériques et ne pas encore identifier de solution précise (par ex.  ne pas mentionner à ce stade que vous allez déployer une DB MySQL) 
+* Déploiement d'un serveur web qui permettra d'héberger un site vitrine présentant les produits de woodytoys (www.woodytoys.be) et un site de vente réservé aux revendeurs.
 
 ## Identification et comparaison des solutions possibles
+
+* Nginx
+* Apache [CHOIX]
 
 Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
 
@@ -34,3 +35,7 @@ Ex :
 - [] Ecrire le fichier de zone
 - [] Connecter la base de données au serveur web
 - [] ... 
+
+Sources:
+
+* Tremblay, J. (2020, 5 mai). Comparatif Apache vs Nginx 2020 Points Forts et Faibles. Lequel choisir. Tophebergeur Blog. https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread.
