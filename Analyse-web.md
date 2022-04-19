@@ -12,10 +12,10 @@ Responsable : Bouhdid Wassim
 * Apache [CHOIX]
 
 [1]
-| Solution |gratuit ?	| vitesse static	|  vitesse dynamic 	|   traitement contenu dynamic ?	|
+| Solution |gratuit ?	| vitesse static	|  vitesse dynamic 	|   traitement contenu dynamic ?	| ssl ?|
 |---   |---	|---	|---	|---	|
-| Apache    |  V 	|   10770 req/s	|   108 req/s	|   V	|   V	|
-|Nginx |  V 	|   20232 req/s	|   108 req/s	|   V	|   X	|
+| Apache    |  V 	|   10770 req/s	|   108 req/s	|   V	|   V	|   V	|
+|Nginx |  V 	|   20232 req/s	|   108 req/s	|   V	|   X	|   V	|
 
 
 
