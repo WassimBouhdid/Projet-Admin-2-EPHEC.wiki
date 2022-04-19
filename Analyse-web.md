@@ -11,7 +11,12 @@ Responsable : Bouhdid Wassim
 * Nginx
 * Apache [CHOIX]
 
-Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
+| Solution |gratuit ?	| vitesse static	|  vitesse dynamic 	|   traitement contenu dynamic ?	|
+|---   |---	|---	|---	|---	|
+| Apache    |  V 	|   10770 req/s	|   108 req/s	|   V	|   V	|
+|Nginx |  V 	|   20232 req/s	|   108 req/s	|   V	|   X	|
+
+
 
 ## Choix et justification d'une solution
 
