@@ -10,7 +10,7 @@ Ces adresses mail sont :
 * B. Sendmail : Lent, maintenance assez complexe en comparaison à Postfix.
 * C. Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec pour but premier la sécuité. Simple à utiliser et à configurer
 
-# Comparatif (non finalisé)
+# Comparatif
 | Solution |Prix par an  	|Protocole|  Avantages|   Inconvénients|
 |---   |---	|---	|---	|---	|
 | Postfix|   Gratuit |   	SMTP |   Très bonne sécurité, Documentation disponible pour la configuration	|   Ne prends que le protocole SMTP en charge	|
@@ -34,4 +34,4 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] Envoyer/Recevoir des mails vers l'extérieur
 
 Sources:
-* TODO
+* https://fr.wikipedia.org/wiki/Postfix
