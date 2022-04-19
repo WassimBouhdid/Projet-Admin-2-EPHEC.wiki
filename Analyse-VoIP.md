@@ -16,7 +16,7 @@ Une boîte vocale doit être mise à disposition des employé.
 
 # Choix et justification d'une solution
 
-* Asterisk pour sa gratuité [A compléter]
+* Asterisk pour sa gratuité, fiabilité et robustesse cela fait de lui un des plus utilisé pour la VoIP. Il dispose d'une messagerie vocale, de la redirection d'appels?
 
 # Element de configuration
 
@@ -29,3 +29,4 @@ Une boîte vocale doit être mise à disposition des employé.
 
 Sources:
 *TODO
+https://wikimemoires.net/2011/03/etude-comparative-des-plateformes-voip-et-asterisk/ 
