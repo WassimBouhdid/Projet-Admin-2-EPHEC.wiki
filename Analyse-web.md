@@ -45,4 +45,4 @@ Sources:
 
 * [1] Tremblay, J. (2020, 5 mai). Comparatif Apache vs Nginx 2020 Points Forts et Faibles. Lequel choisir. Tophebergeur Blog. https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread.
 * [2] Wikipedia contributors. (2022b, avril 11). Comparison of web server software. Wikipedia. Consulté le 17 avril 2022, à l’adresse https://en.wikipedia.org/wiki/Comparison_of_web_server_software
-* [3] Hari, S. (2022, 1 mars). NGINX vs Apache : Head to Head Comparison. Hackr.Io. Consulté le 14 avril 2022, à l’adresse https://hackr.io/blog/nginx-vs-apache#:%7E:text=NGINX%20performs%202.5%20times%20faster,fast%20and%20consumed%20less%20memory.
+* [3] Bali, K. (2021, 5 janvier). Apache Vs NGINX – Which Is The Best Web Server for You? ServerGuy.Com. Consulté le 25 avril 2022, à l’adresse https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thread.
