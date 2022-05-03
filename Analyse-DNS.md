@@ -13,8 +13,9 @@ Notre client Woody toys a besoin du déploiement d'un DNS externe qui permettra 
 
 
 ## Comparatif
+[1][2][3]
 
-| Solution |gratuit	|Recursion	|  Authoritaire 	|   DNSSEC	|   Rôle	| [1][2][3]
+| Solution |gratuit	|Recursion	|  Authoritaire 	|   DNSSEC	|   Rôle	| 
 |---   |---	|---	|---	|---	|---	|
 | Bind9    |  gratuit 	|   V	|   V	|   V	|SOA externe, SOA interne, Résolveur|
 |DNSmasq |  gratuit 	|   X	|   +/-	|   V	|Résolveur seulement|
