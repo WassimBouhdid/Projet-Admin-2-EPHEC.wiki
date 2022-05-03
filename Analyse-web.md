@@ -15,8 +15,8 @@ Responsable : Bouhdid Wassim
 [1]
 | Solution |gratuit ?	| vitesse site static	|  vitesse site dynamic 	|   traitement contenu dynamic ?	| ssl ?|
 |---   |---	|---	|---	|---	|---	|
-| Apache    |  V 	|   10770 req/s	[1]|   108 req/s [1]	|   V	|   V [2]	|
-|Nginx |  V 	|   20232 req/s [1]	|   108 req/s [1]	|   V	|   V [2]	|
+| Apache    |  V 	|   10770 req/s	[1]|   108 req/s [1]	|   V [1][2][3]	|   V [2]	|
+|Nginx |  V 	|   20232 req/s [1]	|   108 req/s [1]	|   V [1][2][3]	|   V [2]	|
 
 
 
