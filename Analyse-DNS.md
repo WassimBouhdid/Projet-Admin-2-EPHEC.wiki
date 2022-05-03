@@ -30,7 +30,9 @@ Nous décidons donc après notre analyse d'utiliser Bind9.
 * Permets la récursion et la création de serveur de nom autoritaire.
 * Permets la récursion et l'itération.
 * Bind9 permet d'utiliser DNSSEC qi est un renforcement de la sécurisation du DNS via une authentification par signatures numériques.
-* Complets qui peuvent s'adapter à tout projet.
+* fonctionnalité RRL : amélioration du protocole dns sur les serveurs autoritaire permettant de réduire les effet ddos sur les machines des clients.
+* Complets qui peuvent s'adapter à tout projet car peut-être utilisé comme SOA externe/interne et résolveur.
+* peut-être configurer pour l'IPv6 si besoin est.
 
 ## schéma d'architecture
 
