@@ -25,6 +25,9 @@ Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet très bi
 
 Nginx est plus performant qu'apache pour ce qui est des sites dynamiques mais il est a cause du fait qu'il ne gère pas ce genre de site plus compliqué à configurer et utiliser.
 
+## Schéma d'architecture
+
+![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/images%20wiki/sch%C3%A9ma%20d'architecture%20final.PNG)
 
 ## Liste des tâches
 
