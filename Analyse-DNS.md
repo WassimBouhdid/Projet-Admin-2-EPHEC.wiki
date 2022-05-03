@@ -26,12 +26,12 @@ Notre client Woody toys a besoin du déploiement d'un DNS externe qui permettra 
 
 Nous décidons donc après notre analyse d'utiliser Bind9.
 
-* Permets la récursion et la création de serveur de nom autoritaire.
-* Permets la récursion et l'itération.
-* Bind9 permet d'utiliser DNSSEC qi est un renforcement de la sécurisation du DNS via une authentification par signatures numériques.
-* fonctionnalité RRL : amélioration du protocole dns sur les serveurs autoritaire permettant de réduire les effet ddos sur les machines des clients.
-* Complets qui peuvent s'adapter à tout projet car peut-être utilisé comme SOA externe/interne et résolveur.
-* peut-être configurer pour l'IPv6 si besoin est.
+* Permets la récursion et la création de serveur de nom autoritaire. [1]
+* Permets la récursion et l'itération. [1]
+* Bind9 permet d'utiliser DNSSEC qi est un renforcement de la sécurisation du DNS via une authentification par signatures numériques. [1] [3]
+* fonctionnalité RRL : amélioration du protocole dns sur les serveurs autoritaire permettant de réduire les effet ddos sur les machines des clients. [3]
+* Complets qui peuvent s'adapter à tout projet car peut-être utilisé comme SOA externe/interne et résolveur. [2] [3]
+* peut-être configurer pour l'IPv6 si besoin est. [1] [3]
 
 ## schéma d'architecture
 
