@@ -21,9 +21,11 @@ Responsable : Bouhdid Wassim
 
 ## Choix et justification d'une solution
 
-Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet très bien le déploiement de site static et dynamique. Contrairement à Nginx qui gère le static mais au niveau du dynamique il a besoin d'un processus externe(php-fpm).
+Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet très bien le déploiement de site static et dynamique. Contrairement à Nginx qui gère le static mais au niveau du dynamique il a besoin d'un processus externe(php-fpm). [1]
 
-Nginx est plus performant qu'apache pour ce qui est des sites dynamiques mais il est a cause du fait qu'il ne gère pas ce genre de site plus compliqué à configurer et utiliser.
+Nginx est plus performant qu'apache pour ce qui est des sites dynamiques mais il est a cause du fait qu'il ne gère pas ce genre de site plus compliqué à configurer et utiliser. [1]
+
+Les serveurs apache sont modulable, donc plus flexible et peuvent s'adaptés plus efficacement lorsqu'il y a besoin d'une personalisation en profondeur du serveur. [4]
 
 ## Schéma d'architecture
 
@@ -46,3 +48,4 @@ Sources:
 * [1] Tremblay, J. (2020, 5 mai). Comparatif Apache vs Nginx 2020 Points Forts et Faibles. Lequel choisir. Tophebergeur Blog. https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread.
 * [2] Wikipedia contributors. (2022b, avril 11). Comparison of web server software. Wikipedia. Consulté le 17 avril 2022, à l’adresse https://en.wikipedia.org/wiki/Comparison_of_web_server_software
 * [3] Bali, K. (2021, 5 janvier). Apache Vs NGINX – Which Is The Best Web Server for You? ServerGuy.Com. Consulté le 25 avril 2022, à l’adresse https://serverguy.com/comparison/apache-vs-nginx/#:%7E:text=The%20main%20difference%20between%20Apache,multiple%20requests%20within%20one%20thread.
+* [4] Rankin, T. (2021, 30 décembre). Nginx vs Apache : Which Is the Best Web Server? ThemeIsle Blog. Consulté le 25 avril 2022, à l’adresse https://themeisle.com/blog/nginx-vs-apache/
