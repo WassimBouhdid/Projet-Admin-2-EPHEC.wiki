@@ -12,7 +12,6 @@ Responsable : Bouhdid Wassim
 * Nginx
 * Apache [CHOIX]
 
-[1]
 | Solution |gratuit ?	| vitesse site static	|  vitesse site dynamic 	|   traitement contenu dynamic ?	| ssl ?|
 |---   |---	|---	|---	|---	|---	|
 | Apache    |  V 	|   10770 req/s	[1]|   108 req/s [1]	|   V [1][2][3]	|   V [2]	|
@@ -22,11 +21,11 @@ Responsable : Bouhdid Wassim
 
 ## Choix et justification d'une solution
 
-Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet nativement très bien le déploiement de site static et dynamique. Contrairement à Nginx qui gère le static mais au niveau du dynamique il a besoin d'un processus externe(php-fpm). [1]
+Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet nativement très bien le déploiement de sites statics et dynamiques. Contrairement à Nginx qui gère le static mais au niveau du dynamique il a besoin d'un processus externe(php-fpm). [1]
 
 Le site b2b utilisant du PHP nous décidons alors de nous diriger vers apache.
 
-Nginx est plus performant qu'apache pour ce qui est des sites dynamiques mais il est a cause du fait qu'il ne gère pas ce genre de site plus compliqué à configurer et utiliser. [1]
+Nginx est plus performant qu'apache pour ce qui est des sites dynamiques mais il est plus compliqué à configurer et utiliser car il ne gère pas ce genre de site . [1]
 
 Les serveurs apache sont modulable, donc plus flexible et peuvent s'adaptés plus efficacement lorsqu'il y a besoin d'une personalisation en profondeur du serveur. [4]
 
