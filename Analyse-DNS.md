@@ -14,7 +14,7 @@ Notre client Woody toys a besoin du déploiement d'un DNS externe qui permettra 
 
 ## Comparatif
 
-| Solution |gratuit	|Recursion	|  Authoritaire 	|   DNSSEC	|   Rôle	|
+| Solution |gratuit	|Recursion	|  Authoritaire 	|   DNSSEC	|   Rôle	| [1][2][3]
 |---   |---	|---	|---	|---	|---	|
 | Bind9    |  gratuit 	|   V	|   V	|   V	|SOA externe, SOA interne, Résolveur|
 |DNSmasq |  gratuit 	|   X	|   +/-	|   V	|Résolveur seulement|
@@ -49,7 +49,7 @@ Exemple : dig @8.8.8.8 www.MES-A1.ephec-ti.be
 
 ## Source
 
-* Wikipedia contributors. (2022, 11 avril). Comparison of DNS server software. Wikipedia. https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
-* TinyDNS.org. (2017, 18 septembre). Compare The Different DNS Servers : Which One Is Right For You ? | TinyDNS.org. TinyDNS. https://tinydns.org/compare-different-dns-servers/
-* Kibet Jhon. (2021, 22 septembre). Bind vs dnsmasq vs PowerDNS vs Unbound. Computingforgeeks. Consulté le 10 avril 2022, à l’adresse https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
+* [1] Wikipedia contributors. (2022, 11 avril). Comparison of DNS server software. Wikipedia. https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
+* [2] TinyDNS.org. (2017, 18 septembre). Compare The Different DNS Servers : Which One Is Right For You ? | TinyDNS.org. TinyDNS. https://tinydns.org/compare-different-dns-servers/
+* [3] Kibet Jhon. (2021, 22 septembre). Bind vs dnsmasq vs PowerDNS vs Unbound. Computingforgeeks. Consulté le 10 avril 2022, à l’adresse https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
 
