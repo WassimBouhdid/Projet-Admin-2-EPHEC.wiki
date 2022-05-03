@@ -4,7 +4,8 @@ Responsable : Bouhdid Wassim
 
 ## Besoins techniques 
 
-* Déploiement d'un serveur web qui permettra d'héberger un site vitrine présentant les produits de woodytoys (www.woodytoys.be) et un site de vente réservé aux revendeurs.
+* Déploiement d'un serveur web qui permettra d'héberger un site vitrine présentant les produits de woodytoys (www.woodytoys.be)
+* Déploiement d'un serveur web qui permettra d'héberger un site de vente enligne destiné au revendeurs (b2b.woodytoys.be)
 
 ## Identification et comparaison des solutions possibles
 
@@ -21,7 +22,9 @@ Responsable : Bouhdid Wassim
 
 ## Choix et justification d'une solution
 
-Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet très bien le déploiement de site static et dynamique. Contrairement à Nginx qui gère le static mais au niveau du dynamique il a besoin d'un processus externe(php-fpm). [1]
+Nous allons utiliser Apache. C'est un serveur web polyvalent qui permet nativement très bien le déploiement de site static et dynamique. Contrairement à Nginx qui gère le static mais au niveau du dynamique il a besoin d'un processus externe(php-fpm). [1]
+
+Le site b2b utilisant du PHP nous décidons alors de nous diriger vers apache.
 
 Nginx est plus performant qu'apache pour ce qui est des sites dynamiques mais il est a cause du fait qu'il ne gère pas ce genre de site plus compliqué à configurer et utiliser. [1]
 
