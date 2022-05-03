@@ -31,6 +31,9 @@ Nous décidons donc après notre analyse d'utiliser Bind9.
 * Bind9 permet d'utiliser DNSSEC qi est un renforcement de la sécurisation du DNS via une authentification par signatures numériques.
 * Complets qui peuvent s'adapter à tout projet.
 
+## schéma d'architecture
+
+![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/images%20wiki/sch%C3%A9ma%20d'architecture%20final.PNG)
 
 ## Eléments de configuration
 
