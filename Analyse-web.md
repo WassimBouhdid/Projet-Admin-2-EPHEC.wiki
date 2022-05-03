@@ -14,8 +14,8 @@ Responsable : Bouhdid Wassim
 [1]
 | Solution |gratuit ?	| vitesse site static	|  vitesse site dynamic 	|   traitement contenu dynamic ?	| ssl ?|
 |---   |---	|---	|---	|---	|---	|
-| Apache    |  V 	|   10770 req/s	|   108 req/s	|   V	|   V	|
-|Nginx |  V 	|   20232 req/s	|   108 req/s	|   V	|   V	|
+| Apache    |  V 	|   10770 req/s	[1]|   108 req/s [1]	|   V	|   V [2]	|
+|Nginx |  V 	|   20232 req/s [1]	|   108 req/s [1]	|   V	|   V [2]	|
 
 
 
@@ -44,5 +44,5 @@ Nginx est plus performant qu'apache pour ce qui est des sites dynamiques mais il
 Sources:
 
 * [1] Tremblay, J. (2020, 5 mai). Comparatif Apache vs Nginx 2020 Points Forts et Faibles. Lequel choisir. Tophebergeur Blog. https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:%7E:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread.
-* Wikipedia contributors. (2022b, avril 11). Comparison of web server software. Wikipedia. Consulté le 17 avril 2022, à l’adresse https://en.wikipedia.org/wiki/Comparison_of_web_server_software
-* Hari, S. (2022, 1 mars). NGINX vs Apache : Head to Head Comparison. Hackr.Io. Consulté le 14 avril 2022, à l’adresse https://hackr.io/blog/nginx-vs-apache#:%7E:text=NGINX%20performs%202.5%20times%20faster,fast%20and%20consumed%20less%20memory.
+* [2] Wikipedia contributors. (2022b, avril 11). Comparison of web server software. Wikipedia. Consulté le 17 avril 2022, à l’adresse https://en.wikipedia.org/wiki/Comparison_of_web_server_software
+* [3] Hari, S. (2022, 1 mars). NGINX vs Apache : Head to Head Comparison. Hackr.Io. Consulté le 14 avril 2022, à l’adresse https://hackr.io/blog/nginx-vs-apache#:%7E:text=NGINX%20performs%202.5%20times%20faster,fast%20and%20consumed%20less%20memory.
