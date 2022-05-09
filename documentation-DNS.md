@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+On peut retrouver les fichiers de configuration : (dossier dns)[https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/tree/main/dns ]
 
 Ils ont organisés de la manière suivante : 
 
