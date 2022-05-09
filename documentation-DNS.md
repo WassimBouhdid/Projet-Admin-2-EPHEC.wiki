@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-On peut retrouver les fichiers de configuration : (dossier dns)[https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/tree/main/dns ]
+On peut retrouver les fichiers de configuration : [[https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/tree/main/dns ]]
 
 Ils ont organisés de la manière suivante : 
 
