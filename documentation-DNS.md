@@ -25,10 +25,15 @@ Dans le container tout les fichiers de confiuration seront ajoutés dans le doss
 Dans le fichier named.conf vous pouvez ajouter de nouvelles zones. Pour en ajouter il vous suffit de rajouter ceci:
 
 `
+
 zone "[nom de la zone]" IN {
+
   type [type de zone];
+
   file "[chemain absolut vers le fichier de configuration de zone]";
+
 };
+
 `
 
 Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soit pris en compte. Pour cela vous pouvez utilisez cette commande:
