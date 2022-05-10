@@ -39,7 +39,7 @@ On a une DMZ et une zone intranet. La zone DMZ contiendra tout les services qui 
 
 Nous avons un serveurs web se trouvant dans la DMZ et un autre dans l'intranet. Celui dans la DMZ qui est le site vitrine (www.woodytoys.be) sera accessible a tous mais celui dans l'intranet (b2b.woodytoys.be) est seulement destiné au revendeur donc seulement accessible en interne.
 
-Erreur retrouvé dans le schéma la zone sécurisée et la db quelle contient doit se trouvé du coté intranet lier au site dynamic b2b.
+Attention : Erreur retrouvé dans le schéma la zone sécurisée et la db quelle contient doit se trouvé du coté intranet lier au site dynamic b2b.
 
 ## Liste des tâches
 
