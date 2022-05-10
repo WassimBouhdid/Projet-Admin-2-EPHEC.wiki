@@ -84,9 +84,13 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 * ping 
 * nmap : Permet d'identifier et lister les ports ouverts.
 * dnsutils : package contenant divers outils aidant à debug des services dns.
+comment installer install ?
+
+apt-get install -y dnsutils
+
 * tcpdump : Alternative à Wireshark en ligne de commande.
 
-pour installer tcpdump.
+comment installer tcpdump ?
 
 `apt-get install tcpdump`
 
