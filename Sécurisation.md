@@ -37,7 +37,10 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 ##  Choix des contre-mesures et justification. 
 
-*
+* Fail2ban
+* Authentification par clefs
+* mots de passe fort
+* désactivation de l'accès root par ssh
 
 ##  Identification des risques résiduels (non-couverts par des contre-mesures)
 
@@ -45,11 +48,29 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 ##  Contre-mesures mises en place
 
 * Fail2ban
+
+installer Fail2ban
+
+` sudo pat install fail2ban `
+
+Lancer Fail2ban
+
+`systemctl start fail2ban`
+
 * authentification par clef ssh
+
+Les clefs public se trouve dans le fichier ./ssh/authorized_keys
+
+`ssh-rsa [cléf public]`
+
 * mot de passe à force haute (logueur:16,lettre + chiffre + caractère spéciaux)
 * accès en root en ssh est désactivé (sshd_config)
 
-Liste des contre-mesures réellement mises en place sur les VPS et leur configuration (Fail2Ban, Firewall etc.) + état des lieux de leur fonctionnement.  
+Modifier le fichier /etc/ssh/sshd_config et mettre le paramètres PermitRootLogin égale à "no"
+
+Relancer le service ssh
+
+systemctl restart sshd
 
 ##  sources
 
