@@ -38,6 +38,13 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 * named-checkzone [fichier de zone] [fichier de zone]
 * dig :
 * ping : 
+* tcpdump : alternative à wireshark mais en ligne de commande
+### pour installer tcpdump
+
+`apt-get install tcpdump`
+
+lancer tcpdump
+`tcpdump -i [nom de l'interface sur laquelle on veut une capture]`
 
 ## Erreurs fréquentes
 
