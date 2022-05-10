@@ -12,7 +12,7 @@ fichier de configuration générales de bind. C'est dans ce fichier que les zone
 
 Un dockerfile: https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/Dockerfile.dockerfile
 
-Dans le container tout les fichiers de confiuration seront ajoutés dans le dossier etc/bind
+Dans le container tout les fichiers de configuration seront ajoutés dans le dossier etc/bind
  
 # Maintenance
 
