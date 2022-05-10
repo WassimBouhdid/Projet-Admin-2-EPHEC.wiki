@@ -2,26 +2,57 @@
 
 ## DNS Cache Poisoning et spoofing
 
+Le cache poisonning et spoofing permet à des hackers d'acheminer les utilisateurs souhaitant aller sur un site vers un faux site. 
+
+Ce risque peut causer le fait que l'utilisateur ne sera pas correctement rediriger vers le bon site mais aussi du phishing ( récupération de données personnel )si l'utilisateur intéragit avec ce site frauduleux.
+
 ## Attaque par amplification DNS
+
+les attaque par amplification DNS renforce les attaques de déni deservice distribuées(DDoS).
+
+Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur infectés par un logiciels afin d'envoyer une grandes quantités de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
+
+Pour réaliser des attaques DDoS on utilise un botnet mais dans ce cas la le botnet ne va pas prendre la victime directement pour cible mais il va envoyer ses requête vers d'autre systèmes et services.
+En répondant, ces systèmes et services vont envoyer du trafic encore plus important vers la victime.
+La victime sera alors plus gravement touchée. 
 
 ## Attaque DDoS
 
+Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur infectés par un logiciels afin d'envoyer une grandes quantités de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
 
 #  Contre-mesures contrant les risques identifiés
 
 ## DNS Cache Poisoning et spoofing
 
+* mettre à jour régulièrement le service et dans notre cas Bind9
+* La diminution des TTL
+* suppression régulière des caches DNS
+*  configuration de DNSSEC
+
 ## Attaque par amplification DNS
 
+* configuration d'un firewall permettant de reconnaitre les attaques DDoS
+* hébergerle service sur plusieurs serveurs et faire du node balancing comme ça si un serveur est surchargé un autre peut prendre le relai
+
 ## Attaque DDoS
+
+* filtrage anti-DDoS
+* DNSSEC
 
 #  Choix des contre-mesures et justification.
 
-## DNS Cache Poisoning et spoofing
+## Sécurisation du VPS
 
-## Attaque par amplification DNS
+* Fail2ban
+* Authetification par clef ssh
+* mettre à jour régulièrement le contenu du vps
 
-## Attaque DDoS
+## sécurisation BIND9
+
+* empêcher le transfert de zone
+* empêcher la récursion
+
+## Configuration DNSSEC
 
 #  Identification des risques résiduels (non-couverts par des contre-mesures)
 
