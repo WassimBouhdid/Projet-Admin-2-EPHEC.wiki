@@ -60,4 +60,5 @@ https://www.eurovps.com/blog/20-ways-to-secure-linux-vps/
 
 * Bruno. (2018, 15 mars). fail2ban [Wiki ubuntu-fr]. Wiki Ubuntu. Consulté le 5 mai 2022, à l’adresse 
 https://doc.ubuntu-fr.org/fail2ban
-***
+
+* Unknown. (2019a). Fail2ban. Fail2Ban. Consulté le 5 mai 2022, à l’adresse https://www.fail2ban.org/wiki/index.php/Main_Page
