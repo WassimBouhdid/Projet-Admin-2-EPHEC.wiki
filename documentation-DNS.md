@@ -22,6 +22,8 @@ Dans le container tout les fichiers de confiuration seront ajoutés dans le doss
 
 # ajouter/supprimer/modifier
 
+## named.conf
+
 Dans le fichier named.conf vous pouvez ajouter de nouvelles zones. Pour en ajouter il vous suffit de rajouter ceci:
 
 `
@@ -30,6 +32,15 @@ zone "[FQDN de la zone]" IN {
   file "[chemin absolut vers le fichier de configuration de zone]";
 };
 `
+
+## fichiers de zone
+
+Lors de l'ajout d'une nouvelle zone il faut bien configurer le $ORIGIN qui sera le nom de la zone.
+ATTENTION : ne pas oublier le "." à la fin !!
+
+Ajout de service dans votre fichier de zone:
+
+`[nom du service] IN [ressource records][ adresse IP du vps sur lequelle le service est hébergé]`
 
 Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soit pris en compte. Pour cela vous pouvez utilisez cette commande:
 
@@ -49,7 +60,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 * dig : dig @[adresse DNS] [nom qui doit être tester]
 * ping 
 * nmap : Permet d'identifier et lister les ports ouverts
-* tcpdump : Alternative à wireshark mais en ligne de commande
+* tcpdump : Alternative à wireshark en ligne de commande
 
 `apt-get install tcpdump`
 
