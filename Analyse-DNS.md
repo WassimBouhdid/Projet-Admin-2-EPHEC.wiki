@@ -37,9 +37,9 @@ Nous décidons donc après notre analyse d'utiliser Bind9.
 
 ![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/images%20wiki/sch%C3%A9ma%20d'architecture%20final.PNG)
 
-Dans mon schéma réseaux j'ai donc créer 4 zones. 
+Dans mon schéma réseaux j'ai donc crée 4 zones. 
 
-on retrove DMZ qui contient tout les services qui seront accessible à partir de l'extérieur. C'est dans cette zone que l'on pourra retrouver notre SOA externe. Il se trouve à cet emplacement car il doit être accessible par l'extérieur et gerer la zone  qui contiendra tout les autres services de la DMZ.
+on retrouve DMZ qui contient tous les services qui seront accessibles à partir de l'extérieur. C'est dans cette zone que l'on pourra retrouver notre SOA externe. Il se trouve à cet emplacement car il doit être accessible par l'extérieur et gérer la zone  qui contiendra tous les autres services de la DMZ.
 
 ## Eléments de configuration
 
