@@ -31,15 +31,16 @@ Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vou
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-* Dans les logs de Bind9 qui se trouve dans le dossier var/log/syslog
-* netstat : qui permet d'avoir une liste des port qui sont ouvert sur le serveur.
-* ps -A: Affichage des processus qui tourne sur la machine.
-* named-checkconf -z
-* named-checkzone [fichier de zone] [fichier de zone]
-* dig :
-* ping : 
-* tcpdump : alternative à wireshark mais en ligne de commande
-### pour installer tcpdump
+## Dans les logs de Bind9 qui se trouve dans le dossier var/log/syslog
+## netstat : qui permet d'avoir une liste des port qui sont ouvert sur le serveur.
+## ps -A: Affichage des processus qui tourne sur la machine.
+## named-checkconf -z
+## named-checkzone [fichier de zone] [fichier de zone]
+## dig :
+## ping : 
+## tcpdump 
+
+### alternative à wireshark mais en ligne de commande
 
 `apt-get install tcpdump`
 
