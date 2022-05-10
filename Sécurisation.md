@@ -29,8 +29,11 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 ###  connection d'un induvidu inconnu et malveillant
 
 * Empêcher la connection au comptre root via ssh
+* Configuration de l'authentification par clef
 
 ###  Mise à jour non éffectué
+
+* mettre a jour régulièrement le vps
 
 ##  Choix des contre-mesures et justification. 
 
@@ -45,7 +48,6 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 * authentification par clef ssh
 * mot de passe à force haute (logueur:16,lettre + chiffre + caractère spéciaux)
 * accès en root en ssh est désactivé (sshd_config)
-* 
 
 Liste des contre-mesures réellement mises en place sur les VPS et leur configuration (Fail2Ban, Firewall etc.) + état des lieux de leur fonctionnement.  
 
@@ -54,4 +56,8 @@ Liste des contre-mesures réellement mises en place sur les VPS et leur configur
 * EuroVPS. (2022, 7 avril). 20 Ways to Secure Your Linux VPS so You Don’t Get Hacked. Consulté le 5 mai 2022, à l’adresse 
 https://www.eurovps.com/blog/20-ways-to-secure-linux-vps/ 
 
-* Unknown. (2019). What is a Brute Force Attack ? | Definition, Types & How It Works. Fortinet. Consulté le 5 mai 2022, à l’adresse https://www.fortinet.com/resources/cyberglossary/brute-force-attack
+* Unknown. (2019). What is a Brute Force Attack Definition, Types & How It Works. Fortinet. Consulté le 5 mai 2022, à l’adresse https://www.fortinet.com/resources/cyberglossary/brute-force-attack
+
+* Bruno. (2018, 15 mars). fail2ban [Wiki ubuntu-fr]. Wiki Ubuntu. Consulté le 5 mai 2022, à l’adresse 
+https://doc.ubuntu-fr.org/fail2ban
+***
