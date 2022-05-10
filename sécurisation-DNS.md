@@ -9,9 +9,23 @@
 
 #  Contre-mesures contrant les risques identifiés
 
+## DNS Cache Poisoning et spoofing
+
+## Attaque par amplification DNS
+
+## Attaque DDoS
+
 #  Choix des contre-mesures et justification.
 
+## DNS Cache Poisoning et spoofing
+
+## Attaque par amplification DNS
+
+## Attaque DDoS
+
 #  Identification des risques résiduels (non-couverts par des contre-mesures)
+
+
 
 # Sources:
 
