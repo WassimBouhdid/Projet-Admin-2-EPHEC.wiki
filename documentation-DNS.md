@@ -23,6 +23,7 @@ Dans le container tout les fichiers de confiuration seront ajoutés dans le doss
 # ajouter/supprimer/modifier
 
 Dans le fichier named.conf vous pouvez ajouter de nouvelles zones. Pour en ajouter il vous suffit de rajouter ceci:
+
 `
 zone "[nom de la zone]" IN {
   type [type de zone];
@@ -31,6 +32,7 @@ zone "[nom de la zone]" IN {
 `
 
 Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soit pris en compte. Pour cela vous pouvez utilisez cette commande:
+
 `service bind9 restart`
 
 # Troubleshooting
