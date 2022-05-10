@@ -36,8 +36,9 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 ## ps -A: Affichage des processus qui tourne sur la machine.
 ## named-checkconf -z
 ## named-checkzone [fichier de zone] [fichier de zone]
-## dig :
-## ping : 
+## dig 
+## ping 
+## nmap
 ## tcpdump 
 
 ### alternative à wireshark mais en ligne de commande
