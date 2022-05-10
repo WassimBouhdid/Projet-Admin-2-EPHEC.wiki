@@ -32,14 +32,14 @@ Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vou
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
 * Les logs de Bind9 qui se trouve dans le dossier var/log/syslog
-* netstat : qui permet d'avoir une liste des port qui sont ouvert sur le serveur.
+* netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute.
 * ps -A: Affichage des processus qui tourne sur la machine.
-* named-checkconf -z : permet de vérifier la configuration du fichier etc/bind/named.conf mais aussi la configurations des qui sont listé dans celui-ci.
-* named-checkzone [fichier de zone] : permet de vérifier la configuration d'un fichier de zone
+* named-checkconf -z : Permet de vérifier la configuration du fichier etc/bind/named.conf mais aussi la configurations des qui sont listé dans celui-ci.
+* named-checkzone [fichier de zone] : Permet de vérifier la configuration d'un fichier de zone
 * dig : dig @[adresse DNS] [nom qui doit être tester]
 * ping 
-* nmap : permet d'identifier les ports libre
-* tcpdump : alternative à wireshark mais en ligne de commande
+* nmap : Permet d'identifier et lister les ports ouverts
+* tcpdump : Alternative à wireshark mais en ligne de commande
 
 `apt-get install tcpdump`
 
