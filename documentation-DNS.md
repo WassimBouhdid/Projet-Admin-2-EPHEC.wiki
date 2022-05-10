@@ -4,8 +4,10 @@ On peut retrouver les fichiers de configuration : [[https://github.com/WassimBou
 
 Dans le dossier configFiles Dns on peut retrouver
 * le fichier de zone MES-A1.ephec-ti.be : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/MES-A1.ephec-ti.be
+
 Fichier contenant les ressources records de la zone MES-A1.ephec-ti.be
 * Le fichier de configuration Bind9 : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/named.conf
+
 fichier de configuration générales de bind. C'est dans ce fichier que les zones sont nommées et listées.
 
 Un dockerfile: https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/Dockerfile.dockerfile
