@@ -33,13 +33,13 @@ Les serveurs apache sont modulable, donc plus flexible et peuvent s'adaptés plu
 
 ![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/images%20wiki/sch%C3%A9ma%20d'architecture%20final.PNG)
 
-Dans mon schéma réseaux j'ai donc créer 4 zones. 
+Dans mon schéma réseaux j'ai donc crée 4 zones. 
 
-On a une DMZ et une zone intranet. La zone DMZ contiendra tout les services qui peuvent être accessible par l'extérieur. La zone Intranet contiendra tout les services  qui ne peuvent être accessibles que par l'intérieur.
+On a une DMZ et une zone intranet. La zone DMZ contiendra tous les services qui peuvent être accessible par l'extérieur. La zone intranet contiendra tous les services  qui ne peuvent être accessibles que par l'intérieur.
 
-Nous avons un serveurs web se trouvant dans la DMZ et un autre dans l'intranet. Celui dans la DMZ qui est le site vitrine (www.woodytoys.be) sera accessible a tous mais celui dans l'intranet (b2b.woodytoys.be) est seulement destiné au revendeur donc seulement accessible en interne.
+Nous avons un serveur web se trouvant dans la DMZ et un autre dans l'intranet. Celui dans la DMZ qui est le site vitrine (www.woodytoys.be) sera accessible à tous mais celui dans l'intranet (b2b.woodytoys.be) est seulement destiné au revendeur donc seulement accessible en interne.
 
-Attention : Erreur retrouvé dans le schéma la zone sécurisée et la db quelle contient doit se trouvé du coté intranet lier au site dynamic b2b.
+Attention : Erreur retrouvé dans le schéma la zone sécurisée et la db qu'elle contient doit se situer du coté intranet lier au site dynamic b2b.
 
 ## Liste des tâches
 
