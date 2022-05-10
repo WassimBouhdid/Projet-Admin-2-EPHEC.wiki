@@ -25,13 +25,9 @@ Dans le container tout les fichiers de confiuration seront ajoutés dans le doss
 Dans le fichier named.conf vous pouvez ajouter de nouvelles zones. Pour en ajouter il vous suffit de rajouter ceci:
 
 `
-
-zone "[nom de la zone]" IN {
-
-  type [type de zone];
-
-  file "[chemain absolut vers le fichier de configuration de zone]";
-
+zone "MES-A1.ephec-ti.be." IN {
+  type master;
+  file "/etc/bind/MES-A1.ephec-ti.be";
 };
 
 `
