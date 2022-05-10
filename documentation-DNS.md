@@ -43,7 +43,7 @@ Ajout de service dans votre fichier de zone:
 
 `[nom du service] IN [ressource records][ adresse IP du vps sur lequelle le service est hébergé]`
 
-Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soit pris en compte. Pour cela vous pouvez utilisez cette commande:
+Lorsque vous ajoutez de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soient pris en compte. Pour cela vous pouvez utiliser cette commande:
 
 `service bind9 restart`
 
@@ -53,25 +53,27 @@ Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vou
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-* Les logs de Bind9 qui se trouve dans le dossier var/log/syslog
-* netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute.
-* ps -A: Affichage des processus qui tourne sur la machine.
-* named-checkconf -z : Permet de vérifier la configuration du fichier etc/bind/named.conf mais aussi la configurations des qui sont listé dans celui-ci.
+* Les logs de Bind9 qui se trouvent dans le dossier var/log/syslog
+* Netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute.
+* ps -A: Affichage des processus qui tournent sur la machine.
+* named-checkconf -z : Permet de vérifier la configuration du fichier etc/bind/named.conf mais aussi la configuration des qui sont listé dans celui-ci.
 * named-checkzone [fichier de zone] : Permet de vérifier la configuration d'un fichier de zone
-* dig : dig @[adresse DNS] [nom qui doit être tester]
+* dig : dig @[adresse DNS] [nom qui doit être testeé]
 * ping 
 * nmap : Permet d'identifier et lister les ports ouverts
-* tcpdump : Alternative à wireshark en ligne de commande
+* tcpdump : Alternative à Wireshark en ligne de commande
+
+pour installertcpdump
 
 `apt-get install tcpdump`
 
-lancer tcpdump
+pour lancer tcpdump
 
 `tcpdump -i [nom de l'interface sur laquelle on veut une capture]`
 
 ## Erreurs fréquentes
 
-- Oubli de mettre un point à la fin de chaque FQDN -> cause une répétition du nom de domaine à la fin du FQDN érroné
+- Oubli de mettre un point à la fin de chaque FQDN -> cause une répétition du nom de domaine à la fin du FQDN erroné
 - port 53 n'est pas ouvert en udp/tcp -> Dans le Dockerfile bien mettre ces 2 commandes `expose 53/tcp expose 53/udp`
 - Erreur délégation ( glue records ) -> bien s'assurer d'avoir ajouté la délégation dns au niveau du DNS parent via une glue records
 
