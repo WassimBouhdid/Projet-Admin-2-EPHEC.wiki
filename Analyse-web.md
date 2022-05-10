@@ -37,7 +37,9 @@ Dans mon schéma réseaux j'ai donc créer 4 zones.
 
 On a une DMZ et une zone intranet. La zone DMZ contiendra tout les services qui peuvent être accessible par l'extérieur. La zone Intranet contiendra tout les services  qui ne peuvent être accessibles que par l'intérieur.
 
-Nous avons un serveurs web se trouvant dans la DMZ et un autre dans l'intranet
+Nous avons un serveurs web se trouvant dans la DMZ et un autre dans l'intranet. Celui dans la DMZ qui est le site vitrine (www.woodytoys.be) sera accessible a tous mais celui dans l'intranet (b2b.woodytoys.be) est seulement destiné au revendeur donc seulement accessible en interne.
+
+
 
 ## Liste des tâches
 
