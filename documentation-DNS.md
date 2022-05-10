@@ -33,10 +33,10 @@ Arrêtez le service bind.
 
 `service bind9 stop`
 
-mettez à jour apt.
+mettez à jour Bind9.
 
 ` apt-get update`
-` apt-get upgrade`
+` apt-get upgrade Bind`
 
 mettez à jour Bind9.
 
