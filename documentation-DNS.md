@@ -18,7 +18,7 @@ Dans le container tout les fichiers de confiuration seront ajoutés dans le doss
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-<Liste des commandes avec explication de chaque étape>
+
 
 # ajouter/supprimer/modifier
 
@@ -36,6 +36,7 @@ zone "[FQDN de la zone]" IN {
 ## fichiers de zone
 
 Lors de l'ajout d'une nouvelle zone il faut bien configurer le $ORIGIN qui sera le nom de la zone.
+
 ATTENTION : ne pas oublier le "." à la fin !!
 
 Ajout de service dans votre fichier de zone:
