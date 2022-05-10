@@ -2,32 +2,43 @@
 
 On peut retrouver les fichiers de configuration : [[https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/tree/main/dns ]]
 
-Dans le dossier configFiles Dns on peut retrouver
+Dans le dossier configFiles Dns on peut retrouver.
 * le fichier de zone MES-A1.ephec-ti.be : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/MES-A1.ephec-ti.be
 
-Fichier contenant les ressources records de la zone MES-A1.ephec-ti.be
+Fichier contenant les ressources records de la zone MES-A1.ephec-ti.be.
 * Le fichier de configuration Bind9 : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/named.conf
 
 fichier de configuration générales de bind. C'est dans ce fichier que les zones sont nommées et listées.
 
 Un dockerfile: https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/Dockerfile.dockerfile
 
-Dans le container tout les fichiers de configuration seront ajoutés dans le dossier etc/bind
+Dans le container tout les fichiers de configuration seront ajoutés dans le dossier etc/bind.
  
 # Maintenance
 
+## commandes utiles
+
+lancer le service bind9.
+`service bind9 start` ou named -g -& (-& permet de lancer le service en arrière plan)
+
+arrêter le service bind9.
+`service bind9 stop`
+
+affichage du status du service bind9.
+`service bind9 status`
+
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-Arrêtez le service bind
+Arrêtez le service bind.
 
 `service bind9 stop`
 
-mettez à jour apt
+mettez à jour apt.
 
 ` apt-get update`
 ` apt-get upgrade`
 
-mettez à jour Bind9
+mettez à jour Bind9.
 
 `apt-get install bind9`
 
@@ -68,17 +79,18 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 * Netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute.
 * ps -A: Affichage des processus qui tournent sur la machine.
 * named-checkconf -z : Permet de vérifier la configuration du fichier etc/bind/named.conf mais aussi la configuration des qui sont listé dans celui-ci.
-* named-checkzone [fichier de zone] : Permet de vérifier la configuration d'un fichier de zone
+* named-checkzone [fichier de zone] : Permet de vérifier la configuration d'un fichier de zone.
 * dig : dig @[adresse DNS] [nom qui doit être testeé]
 * ping 
-* nmap : Permet d'identifier et lister les ports ouverts
-* tcpdump : Alternative à Wireshark en ligne de commande
+* nmap : Permet d'identifier et lister les ports ouverts.
+* dnsutils : package contenant divers outils aidant à debug des services dns.
+* tcpdump : Alternative à Wireshark en ligne de commande.
 
-pour installertcpdump
+pour installer tcpdump.
 
 `apt-get install tcpdump`
 
-pour lancer tcpdump
+pour lancer tcpdump.
 
 `tcpdump -i [nom de l'interface sur laquelle on veut une capture]`
 
