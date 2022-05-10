@@ -43,6 +43,7 @@ Liste des contre-mesures réellement mises en place sur les VPS et leur configur
 
 ##  sources
 
-* EuroVPS. (2022, 7 avril). 20 Ways to Secure Your Linux VPS so You Don’t Get Hacked. Consulté le 5 mai 2022, à l’adresse https://www.eurovps.com/blog/20-ways-to-secure-linux-vps/ 
+* EuroVPS. (2022, 7 avril). 20 Ways to Secure Your Linux VPS so You Don’t Get Hacked. Consulté le 5 mai 2022, à l’adresse 
+https://www.eurovps.com/blog/20-ways-to-secure-linux-vps/ 
 
 * Unknown. (2019). What is a Brute Force Attack ? | Definition, Types & How It Works. Fortinet. Consulté le 5 mai 2022, à l’adresse https://www.fortinet.com/resources/cyberglossary/brute-force-attack
