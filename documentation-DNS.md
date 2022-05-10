@@ -2,30 +2,26 @@
 
 On peut retrouver les fichiers de configuration : [[https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/tree/main/dns ]]
 
-Ils ont organisés de la manière suivante : 
+Dans le dossier configFiles Dns on peut retrouver
+* le fichier de zone MES-A1.ephec-ti.be : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/MES-A1.ephec-ti.be
+Fichier contenant les ressources records de la zone MES-A1.ephec-ti.be
+* Le fichier de configuration Bind9 : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/named.conf
+fichier de configuration générales de bind. C'est dans ce fichier que les zones sont nommées et listées.
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+Un dockerfile: https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/Dockerfile.dockerfile
 
+Dans le container tout les fichiers de confiuration seront ajoutés dans le dossier etc/bind
+ 
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
 <Liste des commandes avec explication de chaque étape>
 
-## Procédure en cas d'ajout d'un nouvel utilisateur
+## ajouter/supprimer/modifier
 
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas de départ d'un employé
-
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'une nouvelle page web
-
-<Liste des commandes avec explication de chaque étape>
+Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soit pris en compte. Pour cela vous pouvez utilisez cette commande:
+`service bind9 restart`
 
 # Troubleshooting
 
@@ -33,15 +29,19 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+* Dans les logs de Bind9 qui se trouve dans le dossier var/log/syslog
+* netstat : qui permet d'avoir une liste des port qui sont ouvert sur le serveur.
+* ps -A: Affichage des processus qui tourne sur la machine.
+* named-checkconf -z
+* named-checkzone [fichier de zone] [fichier de zone]
+* dig :
+* ping : 
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+- Oubli de mettre un point à la fin de chaque FQDN -> cause une répétition du nom de domaine à la fin du FQDN érroné
+- port 53 n'est pas ouvert en udp/tcp -> Dans le Dockerfile bien mettre ces 2 commandes `expose 53/tcp expose 53/udp`
+- Erreur délégation ( glue records ) -> bien s'assurer d'avoir ajouté la délégation dns au niveau du DNS parent via une glue records
 
 
 
