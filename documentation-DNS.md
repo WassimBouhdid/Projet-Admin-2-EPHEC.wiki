@@ -18,7 +18,18 @@ Dans le container tout les fichiers de configuration seront ajoutés dans le dos
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
+Arrêtez le service bind
 
+`service bind9 stop`
+
+mettez à jour apt
+
+` apt-get update`
+` apt-get upgrade`
+
+mettez à jour Bind9
+
+`apt-get install bind9`
 
 # ajouter/supprimer/modifier
 
