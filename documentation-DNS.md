@@ -29,7 +29,6 @@ zone "MES-A1.ephec-ti.be." IN {
   type master;
   file "/etc/bind/MES-A1.ephec-ti.be";
 };
-
 `
 
 Lorsque vous ajouter de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soit pris en compte. Pour cela vous pouvez utilisez cette commande:
