@@ -16,11 +16,19 @@ Les mise à jour sont très importante pour reglé des faille de sécurité dans
 
 ###  DDos
 
+Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur infectés par un logiciels afin d'envoyer une grandes quantités de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
+
 ##  Contre-mesures contrant les risques identifiés
 
 ###  Brute Force
 
+* configuration Fail2Ban
+* configuraton d'un pare-feu
+* création de mots de passe assez "fort" en utilisant des majuscules,des chiffre, une longueur suffisante (minimum 16 caractères), des caractères spéciaux. ATTENTION: éviter d'utiliser des mot de passe usuel et d'utiliser le même mot de passe pour plusieurs services.
+
 ###  connection d'un induvidu inconnu et malveillant
+
+* Empêcher la connection au comptre root via ssh
 
 ###  Mise à jour non éffectué
 
