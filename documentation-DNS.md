@@ -75,7 +75,7 @@ Lorsque vous ajoutez de nouveaux éléments dans la configuration de Bind il vou
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-* Les logs de Bind9 qui se trouvent dans le dossier var/log/syslog
+* Les logs de Bind9 qui se trouvent dans le dossier /var/log/named/named.log
 * Netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute.
 * ps -A: Affichage des processus qui tournent sur la machine.
 * named-checkconf -z : Permet de vérifier la configuration du fichier etc/bind/named.conf mais aussi la configuration des qui sont listé dans celui-ci.
