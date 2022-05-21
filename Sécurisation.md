@@ -39,7 +39,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 * [7] configuration Fail2Ban : Fail2Ban cherche des tentatives répétées de connexions et banni la source de ces connexions. Cela permet donc de nous protégé des assauts de bots qui essaye de se connecté à notre vps
 * [5] configuraton d'un pare-feu iptables : Il s'agit  d'une interface en ligne de commande permettant de configurer netfilter. Netfilter est un module disponible sur toutes les distribution linux qui a une fonction pare-feu. Un pare feu est un outil réseaux permettant de contrôlé le trafic entran et sortant d'un réseaux et qui décide de bloquer ou de d'accepter certain trafic à l'aide de règle de sécurité.
-* Authentification par clefs
+* Authentification par clefs [8]
 * mots de passe fort
 * désactivation de l'accès root par ssh
 
@@ -63,7 +63,7 @@ Pour terminer la configuration de Fail2Ban il nous reste plus qu'à relancer le 
 
 systemctl restart fail2ban
 
-* authentification par clef ssh
+* authentification par clef ssh [8]
 
 sur windows on peut instaler l'outil puttygen qui permet de créer une paire de cléfs et sur Linux on peut utiliser la commande `ssh-keygen -t rsa`
 
@@ -120,3 +120,5 @@ https://doc.ubuntu-fr.org/fail2ban
 * [6] Sécuriser un VPS. (2022, 5 mai). Documentation OVH. Consulté le 10 mai 2022, à l’adresse https://docs.ovh.com/fr/vps/conseils-securisation-vps/
 
 * [7] fail2ban [Wiki ubuntu-fr]. (2020, 25 mars). ubuntu. Consulté le 10 mai 2022, à l’adresse https://doc.ubuntu-fr.org/fail2ban
+
+* [8] Boucheron, B., & Ellingwood, J. (2021, 19 mars). Comment configurer une authentification par clé SSH sur un serveur Linux. DigitalOcean Community. Consulté le 10 mai 2022, à l’adresse https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server-fr
