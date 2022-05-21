@@ -79,7 +79,7 @@ Pour changer son mot de passe on peut utiliser :
 
 `passwd`
 
-* accès en root en ssh est désactivé (sshd_config)
+* accès en root en ssh est désactivé (sshd_config) [9]
 
 Pour empêchher l'accès en root via ssh on doit aller danc le fichier etc/ssh/sshd_config et changer le PermitRootLogin  en no.
 
@@ -122,3 +122,5 @@ https://doc.ubuntu-fr.org/fail2ban
 * [7] fail2ban [Wiki ubuntu-fr]. (2020, 25 mars). ubuntu. Consulté le 10 mai 2022, à l’adresse https://doc.ubuntu-fr.org/fail2ban
 
 * [8] Boucheron, B., & Ellingwood, J. (2021, 19 mars). Comment configurer une authentification par clé SSH sur un serveur Linux. DigitalOcean Community. Consulté le 10 mai 2022, à l’adresse https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server-fr
+
+* [9] Saive, R. (2021, 30 décembre). Disable or Enable SSH Root Login and Limit SSH Access in Linux. Tecmint. Consulté le 10 mai 2022, à l’adresse https://www.tecmint.com/disable-or-enable-ssh-root-login-and-limit-ssh-access-in-linux/
