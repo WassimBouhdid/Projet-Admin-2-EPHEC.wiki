@@ -37,7 +37,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 ##  Choix des contre-mesures et justification. 
 
-* configuration Fail2Ban : Fail2Ban cherche des tentatives répétées de connexions et banni la source de ces connexions. Cela permet donc de nous protégé des assauts de bots qui essaye de se connecté à notre vps
+* [7] configuration Fail2Ban : Fail2Ban cherche des tentatives répétées de connexions et banni la source de ces connexions. Cela permet donc de nous protégé des assauts de bots qui essaye de se connecté à notre vps
 * [5] configuraton d'un pare-feu iptables : Il s'agit  d'une interface en ligne de commande permettant de configurer netfilter. Netfilter est un module disponible sur toutes les distribution linux qui a une fonction pare-feu. Un pare feu est un outil réseaux permettant de contrôlé le trafic entran et sortant d'un réseaux et qui décide de bloquer ou de d'accepter certain trafic à l'aide de règle de sécurité.
 * Authentification par clefs
 * mots de passe fort
@@ -45,7 +45,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 ##  Contre-mesures mises en place
 
-* Fail2ban
+* Fail2ban [7]
 
 installer Fail2ban
 
@@ -118,3 +118,5 @@ https://doc.ubuntu-fr.org/fail2ban
 * [5] S., P. (2022, 11 mai). Iptables Tutorial – Securing Ubuntu VPS with Linux Firewall. Hostinger Tutorials. Consulté le 10 mai 2022, à l’adresse https://www.hostinger.com/tutorials/iptables-tutorial
 
 * [6] Sécuriser un VPS. (2022, 5 mai). Documentation OVH. Consulté le 10 mai 2022, à l’adresse https://docs.ovh.com/fr/vps/conseils-securisation-vps/
+
+* [7] fail2ban [Wiki ubuntu-fr]. (2020, 25 mars). ubuntu. Consulté le 10 mai 2022, à l’adresse https://doc.ubuntu-fr.org/fail2ban
