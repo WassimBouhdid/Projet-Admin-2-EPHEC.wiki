@@ -23,7 +23,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 ###  Brute Force
 
 * configuration Fail2Ban
-* configuraton d'un pare-feu iptables
+* configuraton d'un pare-feu iptables [5]
 * création de mots de passe assez "fort" en utilisant des majuscules,des chiffre, une longueur suffisante (minimum 16 caractères), des caractères spéciaux. ATTENTION: éviter d'utiliser des mot de passe usuel et d'utiliser le même mot de passe pour plusieurs services.
 
 ###  connection d'un induvidu inconnu et malveillant
@@ -38,7 +38,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 ##  Choix des contre-mesures et justification. 
 
 * configuration Fail2Ban : Fail2Ban cherche des tentatives répétées de connexions et banni la source de ces connexions. Cela permet donc de nous protégé des assauts de bots qui essaye de se connecté à notre vps
-* configuraton d'un pare-feu iptables : Il s'agit  d'une interface en ligne de commande permettant de configurer netfilter. Netfilter est un module disponible sur toutes les distribution linux qui a une fonction pare-feu. Un pare feu est un outil réseaux permettant de contrôlé le trafic entran et sortant d'un réseaux et qui décide de bloquer ou de d'accepter certain trafic à l'aide de règle de sécurité.
+* [5] configuraton d'un pare-feu iptables : Il s'agit  d'une interface en ligne de commande permettant de configurer netfilter. Netfilter est un module disponible sur toutes les distribution linux qui a une fonction pare-feu. Un pare feu est un outil réseaux permettant de contrôlé le trafic entran et sortant d'un réseaux et qui décide de bloquer ou de d'accepter certain trafic à l'aide de règle de sécurité.
 * Authentification par clefs
 * mots de passe fort
 * désactivation de l'accès root par ssh
@@ -89,7 +89,7 @@ Relancer le service ssh
 
 systemctl restart sshd
 
-* configuration d'un firewall via iptables
+* configuration d'un firewall via iptables [5]
 
 On va surtout controler le trafic entrant.
 
@@ -105,12 +105,16 @@ Après avoir configurer tout les trafics entrant qui seront accepté il faut ref
 
 ##  sources
 
-* EuroVPS. (2022, 7 avril). 20 Ways to Secure Your Linux VPS so You Don’t Get Hacked. Consulté le 5 mai 2022, à l’adresse 
+* [1] EuroVPS. (2022, 7 avril). 20 Ways to Secure Your Linux VPS so You Don’t Get Hacked. Consulté le 5 mai 2022, à l’adresse 
 https://www.eurovps.com/blog/20-ways-to-secure-linux-vps/ 
 
-* Unknown. (2019). What is a Brute Force Attack Definition, Types & How It Works. Fortinet. Consulté le 5 mai 2022, à l’adresse https://www.fortinet.com/resources/cyberglossary/brute-force-attack
+* [2] Unknown. (2019). What is a Brute Force Attack Definition, Types & How It Works. Fortinet. Consulté le 5 mai 2022, à l’adresse https://www.fortinet.com/resources/cyberglossary/brute-force-attack
 
-* Bruno. (2018, 15 mars). fail2ban [Wiki ubuntu-fr]. Wiki Ubuntu. Consulté le 5 mai 2022, à l’adresse 
+* [3] Bruno. (2018, 15 mars). fail2ban [Wiki ubuntu-fr]. Wiki Ubuntu. Consulté le 5 mai 2022, à l’adresse 
 https://doc.ubuntu-fr.org/fail2ban
 
-* Unknown. (2019a). Fail2ban. Fail2Ban. Consulté le 5 mai 2022, à l’adresse https://www.fail2ban.org/wiki/index.php/Main_Page
+* [4] Unknown. (2019a). Fail2ban. Fail2Ban. Consulté le 5 mai 2022, à l’adresse https://www.fail2ban.org/wiki/index.php/Main_Page
+
+* [5] S., P. (2022, 11 mai). Iptables Tutorial – Securing Ubuntu VPS with Linux Firewall. Hostinger Tutorials. Consulté le 10 mai 2022, à l’adresse https://www.hostinger.com/tutorials/iptables-tutorial
+
+* [6] Sécuriser un VPS. (2022, 5 mai). Documentation OVH. Consulté le 10 mai 2022, à l’adresse https://docs.ovh.com/fr/vps/conseils-securisation-vps/
