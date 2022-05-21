@@ -100,7 +100,7 @@ file “mes-a1.ephec-ti.be.signed”;
 
 6. test grâce à dns lookup tools avec l'option DNSKEY (https://mxtoolbox.com/SuperTool.aspx)
 
-![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC)
+![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/images%20wiki/dnskey%20ok.PNG)
 
 # Sources:
 
