@@ -45,7 +45,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 ##  Contre-mesures mises en place
 
-* Fail2ban [7]
+###  Fail2ban [7]
 
 installer Fail2ban
 
@@ -63,7 +63,7 @@ Pour terminer la configuration de Fail2Ban il nous reste plus qu'à relancer le 
 
 systemctl restart fail2ban
 
-* authentification par clef ssh [8]
+###  authentification par clef ssh [8]
 
 sur windows on peut instaler l'outil puttygen qui permet de créer une paire de cléfs et sur Linux on peut utiliser la commande `ssh-keygen -t rsa`
 
@@ -73,13 +73,13 @@ Les clefs public doit être déposer dans le fichier ./ssh/authorized_keys
 
 Si on utilise putty pour se connecté en SSH au vps on devra insérer la clef privée dans la catégorie : connection/SSH/auth
 
-* mot de passe à force haute (logueur:16,lettre + chiffre + caractère spéciaux)
+###  mot de passe à force haute (logueur:16,lettre + chiffre + caractère spéciaux)
 
 Pour changer son mot de passe on peut utiliser : 
 
 `passwd`
 
-* accès en root en ssh est désactivé (sshd_config) [9]
+###  accès en root en ssh est désactivé (sshd_config) [9]
 
 Pour empêchher l'accès en root via ssh on doit aller danc le fichier etc/ssh/sshd_config et changer le PermitRootLogin  en no.
 
@@ -89,7 +89,7 @@ Relancer le service ssh
 
 systemctl restart sshd
 
-* configuration d'un firewall via iptables [5]
+###  configuration d'un firewall via iptables [5]
 
 On va surtout controler le trafic entrant.
 
