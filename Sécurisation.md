@@ -23,7 +23,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 ###  Brute Force
 
 * configuration Fail2Ban
-* configuraton d'un pare-feu
+* configuraton d'un pare-feu iptables
 * création de mots de passe assez "fort" en utilisant des majuscules,des chiffre, une longueur suffisante (minimum 16 caractères), des caractères spéciaux. ATTENTION: éviter d'utiliser des mot de passe usuel et d'utiliser le même mot de passe pour plusieurs services.
 
 ###  connection d'un induvidu inconnu et malveillant
@@ -37,7 +37,8 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 ##  Choix des contre-mesures et justification. 
 
-* Fail2ban
+* configuration Fail2Ban : Fail2Ban cherche des tentatives répétées de connexions et banni la source de ces connexions. Cela permet donc de nous protégé des assauts de bots qui essaye de se connecté à notre vps
+* configuraton d'un pare-feu iptables : Il s'agit  d'une interface en ligne de commande permettant de configurer netfilter. Netfilter est un module disponible sur toutes les distribution linux qui a une fonction pare-feu. Un pare feu est un outil réseaux permettant de contrôlé le trafic entran et sortant d'un réseaux et qui décide de bloquer ou de d'accepter certain trafic à l'aide de règle de sécurité.
 * Authentification par clefs
 * mots de passe fort
 * désactivation de l'accès root par ssh
@@ -56,6 +57,14 @@ installer Fail2ban
 Lancer Fail2ban
 
 `systemctl start fail2ban`
+
+Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. En scrollant un peut on peut appercevoir le service que l'ont doit configurer qui est le service sshd.On peut alors y ajouter la ligne suivante:
+
+` enabled = true `
+
+Pour terminer la configuration de Fail2Ban il nous reste plus qu'à relancer le service Fail2Ban avec la commande suivante : 
+
+systemctl restart fail2ban
 
 * authentification par clef ssh
 
