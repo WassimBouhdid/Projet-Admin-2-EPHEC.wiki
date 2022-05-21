@@ -95,10 +95,12 @@ On va surtout controler le trafic entrant.
 
 par exemple dans le cas du vps qui contient le service dns et mail on accptera le trafic entrant du port 22 (afin de pouvoir se connecter en SSH),53 ( pour le protocole dns ) et 25 ( pour le protocole smtp )
 
-la commande qui permet le trafic entrant ou sortant d'un port : 
+la commande qui permet le trafic entrant ou sortant d'un port :
+ 
 `iptables -A [FLUX] -p [tcp/udp] --dport [numéro de port] -j [ACCEPT/DROP]`
 
 Après avoir configurer tout les trafics entrant qui seront accepté il faut refermer les autres entrée via la commande : 
+
 `iptables -P FORWARD DROP`
 
 ##  sources
