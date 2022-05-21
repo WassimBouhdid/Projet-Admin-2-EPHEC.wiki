@@ -43,9 +43,6 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 * mots de passe fort
 * désactivation de l'accès root par ssh
 
-##  Identification des risques résiduels (non-couverts par des contre-mesures)
-
-
 ##  Contre-mesures mises en place
 
 * Fail2ban
@@ -84,13 +81,23 @@ Pour changer son mot de passe on peut utiliser :
 
 * accès en root en ssh est désactivé (sshd_config)
 
-1. Pour empêchher l'accès en root via ssh on doit aller danc le fichier etc/ssh/sshd_config et changer le PermitRootLogin  en no.
+Pour empêchher l'accès en root via ssh on doit aller danc le fichier etc/ssh/sshd_config et changer le PermitRootLogin  en no.
 
 `PermitRootLogin = no`
 
-2. Relancer le service ssh
+Relancer le service ssh
 
 systemctl restart sshd
+
+* configuration d'un firewall via iptables
+
+On va surtout controler le trafic entrant.
+
+par exemple dans le cas du vps qui contient le service dns et mail on accptera le trafic entrant du port 22 (afin de pouvoir se connecter en SSH),53 ( pour le protocole dns ) et 25 ( pour le protocole smtp )
+
+la commande qui permet le trafic entrant ou sortant d'un port : `iptables -A [FLUX] -p [tcp/udp] --dport [numéro de port] -j [ACCEPT/DROP]`
+
+Après avoir configurer tout les trafics entrant qui seront accepté il faut refermer les autres entrée via la commande : `iptables -P FORWARD DROP`
 
 ##  sources
 
