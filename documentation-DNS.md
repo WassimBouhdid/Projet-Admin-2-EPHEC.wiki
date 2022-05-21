@@ -19,13 +19,13 @@ Dans le container tout les fichiers de configuration seront ajoutés dans le dos
 ## commandes utiles
 
 lancer le service bind9.
-`service bind9 start` ou named -g -& (-& permet de lancer le service en arrière plan)
+`service named start` ou named -g -& (-& permet de lancer le service en arrière plan)
 
 arrêter le service bind9.
-`service bind9 stop`
+`service namedstop`
 
 affichage du status du service bind9.
-`service bind9 status`
+`service namedstatus`
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
@@ -46,14 +46,6 @@ mettez à jour Bind9.
 
 ## named.conf
 
-Dans le fichier named.conf vous pouvez ajouter de nouvelles zones. Pour en ajouter il vous suffit de rajouter ceci:
-
-`
-zone "[FQDN de la zone]" IN {
-  type [type de zone];
-  file "[chemin absolut vers le fichier de configuration de zone]";
-};
-`
 
 ## fichiers de zone
 
@@ -64,6 +56,16 @@ ATTENTION : ne pas oublier le "." à la fin !!
 Ajout de service dans votre fichier de zone:
 
 `[nom du service] IN [ressource records][ adresse IP du vps sur lequelle le service est hébergé]`
+
+### Les différentes RR
+
+* A : contient une adresse IPv4
+* AAAA : contient une adresse IPv6
+* SOA : contient des informations concernant au serveur autoritaire du domaine
+* CNAME : Définition d'un alias
+* MX : renvoie vers un un serveur mail
+* NS : Indique quel serveur DNS fait autorité
+* SRV : contient des informations sur un serveur d'autres services
 
 Lorsque vous ajoutez de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soient pris en compte. Pour cela vous pouvez utiliser cette commande:
 
@@ -101,7 +103,6 @@ pour lancer tcpdump.
 ## Erreurs fréquentes
 
 - Oubli de mettre un point à la fin de chaque FQDN -> cause une répétition du nom de domaine à la fin du FQDN erroné
-- port 53 n'est pas ouvert en udp/tcp -> Dans le Dockerfile bien mettre ces 2 commandes `expose 53/tcp expose 53/udp`
 - Erreur délégation ( glue records ) -> bien s'assurer d'avoir ajouté la délégation dns au niveau du DNS parent via une glue records
 
 
