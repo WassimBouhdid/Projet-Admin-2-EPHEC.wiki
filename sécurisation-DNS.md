@@ -22,6 +22,10 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 #  Contre-mesures contrant les risques identifiés
 
+## contre-mesures global
+
+* mettre à jour régulièrement Bind
+
 ## DNS Cache Poisoning et spoofing
 
 * mettre à jour régulièrement le service et dans notre cas Bind9
@@ -32,7 +36,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 ## Attaque par amplification DNS
 
 * configuration d'un firewall permettant de reconnaitre les attaques DDoS
-* hébergerle service sur plusieurs serveurs et faire du node balancing comme ça si un serveur est surchargé un autre peut prendre le relai
+* hébergerle service sur plusieurs serveurs et faire du node balancing comme ça si un serveur est surchargé un autre peut prendre le relai (redondance)
 
 ## Attaque DDoS
 
@@ -49,10 +53,42 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur 
 
 ## sécurisation BIND9
 
+### dans le fichier named.conf
+
 * empêcher le transfert de zone
+
+`allow-transfer { none; };`
 * empêcher la récursion
 
+`allow-recursion { none; };
+ recursion no;`
+
 ## Configuration DNSSEC
+
+1. Création de 2 cléfs grâce à dnssec-keygen:
+` dnssec-keygen -a RSASHA256 -b 2048 -f KSK mes-a1.ephec-ti.be
+
+dnssec-keygen -a RSASHA256 -b 1280 mes-a1.ephec-ti.be`
+
+2. On active dnssec dans le fichier de configuration named.conf
+
+`
+dnssec-enable yes;
+
+dnssec-validation auto;
+`
+
+3. on inclue les 2 fichiers .key qui ont été créé dans le fichier de zone mes-a1.ephec-ti.be
+
+$INCLUDE ....key
+
+4. signez la zone dns
+
+ `dnssec-signzone -o [nom de la zone] -N INCREMENT -t -k [clef1] db.l2-5.ephec-ti.be [clef2]`
+
+5. ajouter le fichier signé dans la cofiguration de zone dans le fichier named.conf
+
+file “mes-a1.ephec-ti.be.signed”;
 
 #  Identification des risques résiduels (non-couverts par des contre-mesures)
 
