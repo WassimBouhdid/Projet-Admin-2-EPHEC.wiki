@@ -68,16 +68,27 @@ systemctl restart fail2ban
 
 * authentification par clef ssh
 
-Les clefs public se trouve dans le fichier ./ssh/authorized_keys
+sur windows on peut instaler l'outil puttygen qui permet de créer une paire de cléfs et sur Linux on peut utiliser la commande `ssh-keygen -t rsa`
+
+Les clefs public doit être déposer dans le fichier ./ssh/authorized_keys
 
 `ssh-rsa [cléf public]`
 
+Si on utilise putty pour se connecté en SSH au vps on devra insérer la clef privée dans la catégorie : connection/SSH/auth
+
 * mot de passe à force haute (logueur:16,lettre + chiffre + caractère spéciaux)
+
+Pour changer son mot de passe on peut utiliser : 
+
+`passwd`
+
 * accès en root en ssh est désactivé (sshd_config)
 
-Modifier le fichier /etc/ssh/sshd_config et mettre le paramètres PermitRootLogin égale à "no"
+1. Pour empêchher l'accès en root via ssh on doit aller danc le fichier etc/ssh/sshd_config et changer le PermitRootLogin  en no.
 
-Relancer le service ssh
+`PermitRootLogin = no`
+
+2. Relancer le service ssh
 
 systemctl restart sshd
 
