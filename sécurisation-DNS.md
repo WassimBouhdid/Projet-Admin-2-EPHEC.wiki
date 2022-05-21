@@ -98,7 +98,7 @@ cette commande va créé un fichier qui sappelera "mes-a1.ephec-ti.be.signed".
 
 file “mes-a1.ephec-ti.be.signed”;
 
-6. test grâce à dns lookup tools (https://mxtoolbox.com/SuperTool.aspx)
+6. test grâce à dns lookup tools avec l'option DNSKEY (https://mxtoolbox.com/SuperTool.aspx)
 
 ![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC)
 
