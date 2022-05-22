@@ -35,13 +35,12 @@ Un firewall s'occupe de bloquer et/ou d'accepter le trafic entrant et sortant d'
 
 ### Formation afin d'appendre les équipes pour éviter le phishing, les virus et les malwares
 
+La source la plus grande phishing et d'infections par des virus et des malwares est l'erreur humaine. Si des formations sont réalisé afin de prévenir des danger du phishing, des virus et des malwares alors on observera un grande diminution des ataques.
 
+### sécurisation des compte SIP 
 
-### sécurisation des compte SIP
-
-# Contre-mesures mises en place
-
-Liste des contre-mesures réellement mises en place sur les VPS et leur configuration (Fail2Ban, Firewall etc.) + état des lieux de leur fonctionnement.  
+Les utilisateurs SIP devront possédé un mot de passe d'une longueur suffisante (minimum : 12 caractères) et contenir au moin une lettre majuscule,un chiffre et un caractères spéciale.
+De plus, ces Mots de passe devront être chiffré. Pour empêcher le brute force sur les connexions au compte utilisateur SIP on peut configurer Fail2Ban afin de banir les demandes de connexions suspectes.
 
 # source
 
