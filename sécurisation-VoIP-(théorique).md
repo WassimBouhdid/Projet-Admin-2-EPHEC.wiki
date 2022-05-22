@@ -23,12 +23,21 @@ Un utilisateur frauduleux redirige le traffic VoIp vers son réseaux. En faisant
 
 Le phishing es une technique qui est utilisé pour à tromper les utilisateurs et les inciter à fournir leurs informations personneles.
 
+### Virus & Malwares
+
+Les virus et malwares sont des logiciels malveillants qui sont créé pour endommager des système informatique. Les virus et malwares peuvent donc attaqués notre service VoIP et récupéré des données et diminuer les performances du système.
+
 ##  Contre-mesures contrant les risques identifiés
 
-##  Choix des contre-mesures et justification. 
+### Firewall
 
-##  Identification des risques résiduels (non-couverts par des contre-mesures)
+Un firewall s'occupe de bloquer et/ou d'accepter le trafic entrant et sortant d'un port, d'une interface.
 
+### Formation afin d'appendre les équipes pour éviter le phishing, les virus et les malwares
+
+
+
+### sécurisation des compte SIP
 
 # Contre-mesures mises en place
 
