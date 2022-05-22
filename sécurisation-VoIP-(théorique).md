@@ -2,28 +2,28 @@
 
 ##  Identification des risques
 
-###  DOS / déni de service
+###  DOS / déni de service [1] [2]
 
 Les attaques de déni de service vise a saturé le réseaux ou une machine ce qui occasionne une forte diminution de la performance(vitesse, qualité du son).
 Dans le cas de la VoIP, cette attaque ce fait par le billet de bot qui réalise beaucoup d'appel.
 
-###  Spam
+###  Spam [2]
 
 Provients d'une grande quantité de bots qui utilise simultanémant le service. Cela cause des ralentissements et diminution de la qualité audio
 
-###  Les connexion non autorisées
+###  Les connexion non autorisées [2]
 
 Un utilisateur non autorisé s'est procuré l'accès à un compte utilisateur et l'utilise a des fins frauduleuse ;(appel couteux)
 
-###  Les détournements d’appel (man in the middle)
+###  Les détournements d’appel (man in the middle) [2]
 
 Un utilisateur frauduleux redirige le traffic VoIp vers son réseaux. En faisant ça il a accès au transmission vocaux qui passe et il peut les écouter.
 
-###  Phishing
+###  Phishing [2]
 
 Le phishing es une technique qui est utilisé pour à tromper les utilisateurs et les inciter à fournir leurs informations personneles.
 
-### Virus & Malwares
+### Virus & Malwares [2]
 
 Les virus et malwares sont des logiciels malveillants qui sont créé pour endommager des système informatique. Les virus et malwares peuvent donc attaqués notre service VoIP et récupéré des données et diminuer les performances du système.
 
@@ -37,7 +37,7 @@ Un firewall s'occupe de bloquer et/ou d'accepter le trafic entrant et sortant d'
 
 La source la plus grande phishing et d'infections par des virus et des malwares est l'erreur humaine. Si des formations sont réalisé afin de prévenir des danger du phishing, des virus et des malwares alors on observera un grande diminution des ataques.
 
-### sécurisation des compte SIP 
+### sécurisation des compte SIP  
 
 Les utilisateurs SIP devront possédé un mot de passe d'une longueur suffisante (minimum : 12 caractères) et contenir au moin une lettre majuscule,un chiffre et un caractères spéciale.
 De plus, ces Mots de passe devront être chiffré. Pour empêcher le brute force sur les connexions au compte utilisateur SIP on peut configurer Fail2Ban afin de banir les demandes de connexions suspectes.
