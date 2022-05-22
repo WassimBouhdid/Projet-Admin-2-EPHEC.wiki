@@ -2,16 +2,32 @@
 
 ##  Identification des risques
 
-###  DDOS
-###  Les écoutes non autorisées
+###  DOS / déni de service
+
+Les attaques de déni de service vise a saturé le réseaux ou une machine ce qui occasionne une forte diminution de la performance(vitesse, qualité du son).
+Dans le cas de la VoIP, cette attaque ce fait par le billet de bot qui réalise beaucoup d'appel.
+
 ###  Spam
-###  Les détournements d’appel
 
-* Contre-mesures contrant les risques identifiés
+Provients d'une grande quantité de bots qui utilise simultanémant le service. Cela cause des ralentissements et diminution de la qualité audio
 
-* Choix des contre-mesures et justification. 
+###  Les connexion non autorisées
 
-* Identification des risques résiduels (non-couverts par des contre-mesures)
+Un utilisateur non autorisé s'est procuré l'accès à un compte utilisateur et l'utilise a des fins frauduleuse ;(appel couteux)
+
+###  Les détournements d’appel (man in the middle)
+
+Un utilisateur frauduleux redirige le traffic VoIp vers son réseaux. En faisant ça il a accès au transmission vocaux qui passe et il peut les écouter.
+
+###  Phishing
+
+Le phishing es une technique qui est utilisé pour à tromper les utilisateurs et les inciter à fournir leurs informations personneles.
+
+##  Contre-mesures contrant les risques identifiés
+
+##  Choix des contre-mesures et justification. 
+
+##  Identification des risques résiduels (non-couverts par des contre-mesures)
 
 
 # Contre-mesures mises en place
