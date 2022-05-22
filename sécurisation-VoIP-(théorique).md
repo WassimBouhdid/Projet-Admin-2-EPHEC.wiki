@@ -7,23 +7,23 @@
 Les attaques de déni de service vise a saturé le réseaux ou une machine ce qui occasionne une forte diminution de la performance(vitesse, qualité du son).
 Dans le cas de la VoIP, cette attaque ce fait par le billet de bot qui réalise beaucoup d'appel.
 
-###  Spam [2]
+###  Spam [1] [2]
 
 Provients d'une grande quantité de bots qui utilise simultanémant le service. Cela cause des ralentissements et diminution de la qualité audio
 
-###  Les connexion non autorisées [2]
+###  Les connexion non autorisées [1] [2]
 
 Un utilisateur non autorisé s'est procuré l'accès à un compte utilisateur et l'utilise a des fins frauduleuse ;(appel couteux)
 
-###  Les détournements d’appel (man in the middle) [2]
+###  Les détournements d’appel (man in the middle) [1] [2]
 
 Un utilisateur frauduleux redirige le traffic VoIp vers son réseaux. En faisant ça il a accès au transmission vocaux qui passe et il peut les écouter.
 
-###  Phishing [2]
+###  Phishing [1] [2]
 
 Le phishing es une technique qui est utilisé pour à tromper les utilisateurs et les inciter à fournir leurs informations personneles.
 
-### Virus & Malwares [2]
+### Virus & Malwares [1] [2]
 
 Les virus et malwares sont des logiciels malveillants qui sont créé pour endommager des système informatique. Les virus et malwares peuvent donc attaqués notre service VoIP et récupéré des données et diminuer les performances du système.
 
