@@ -28,7 +28,7 @@
 * [[Analyse VoIP]]
 * [[Configuration VoIP]]
 * [[Documentation VoIP]]
-* [[Sécurisation VoIP]]
+* [[sécurisation VoIP (théorique)]]
 
 # Prototype
 
