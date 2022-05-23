@@ -2,30 +2,30 @@
 
 ##  Identification des risques
 
-###  DOS / déni de service [1] [2] [3]
+###  DOS/déni de service [1] [2] [3]
 
-Les attaques de déni de service vise a saturé le réseaux ou une machine ce qui occasionne une forte diminution de la performance(vitesse, qualité du son).
-Dans le cas de la VoIP, cette attaque ce fait par le billet de bot qui réalise beaucoup d'appel.
+Les attaques de déni de service visent à saturer le réseau ou une machine ce qui occasionne une forte diminution de la performance (vitesse, qualité du son).
+Dans le cas de la VoIP, cette attaque se fait par le billet de bot qui réalise beaucoup d'appels.
 
 ###  Spam [1] [2] [3]
 
-Provients d'une grande quantité de bots qui utilise simultanémant le service. Cela cause des ralentissements et diminution de la qualité audio
+Proviens d'une grande quantité de bots qui utilise simultanément le service. Cela cause des ralentissements et diminution de la qualité audio.
 
-###  Les connexion non autorisées [1] [2] [3]
+###  Les connexions non autorisées [1] [2] [3]
 
-Un utilisateur non autorisé s'est procuré l'accès à un compte utilisateur et l'utilise a des fins frauduleuse ;(appel couteux)
+Un utilisateur non autorisé s'est procuré l'accès à un compte utilisateur et l'utilise à des fins frauduleuses ;(appel couteux)
 
 ###  Les détournements d’appel (man in the middle) [1] [2] [3]
 
-Un utilisateur frauduleux redirige le traffic VoIp vers son réseaux. En faisant ça il a accès au transmission vocaux qui passe et il peut les écouter.
+Un utilisateur frauduleux redirige le trafic VoIp vers son réseau. En faisant ça, il a accès aux transmissions vocales qui passent et il peut les écouter.
 
 ###  Phishing [1] [2] [3]
 
-Le phishing es une technique qui est utilisé pour à tromper les utilisateurs et les inciter à fournir leurs informations personneles.
+Le phishing es une technique qui est utilisée pour à tromper les utilisateurs et les inciter à fournir leurs informations personnelles.
 
 ### Virus & Malwares [1] [2] [3]
 
-Les virus et malwares sont des logiciels malveillants qui sont créé pour endommager des système informatique. Les virus et malwares peuvent donc attaqués notre service VoIP et récupéré des données et diminuer les performances du système.
+Les virus et malwares sont des logiciels malveillants qui sont créé pour endommager des systèmes informatiques. Les virus et malwares peuvent donc attaquer notre service VoIP et récupéré des données et diminuer les performances du système.
 
 ##  Contre-mesures contrant les risques identifiés
 
@@ -35,12 +35,12 @@ Un firewall s'occupe de bloquer et/ou d'accepter le trafic entrant et sortant d'
 
 ### Formation afin d'appendre les équipes pour éviter le phishing, les virus et les malwares
 
-La source la plus grande phishing et d'infections par des virus et des malwares est l'erreur humaine. Si des formations sont réalisé afin de prévenir des danger du phishing, des virus et des malwares alors on observera un grande diminution des ataques.
+La source la plus grande phishing et d'infections par des virus et des malwares est l'erreur humaine. Si des formations sont réalisé afin de prévenir des danger du phishing, des virus et des malwares alors on observera une grande diminution des attaques.
 
-### sécurisation des compte SIP  
+### Sécurisation des comptes SIP  
 
-Les utilisateurs SIP devront possédé un mot de passe d'une longueur suffisante (minimum : 12 caractères) et contenir au moin une lettre majuscule,un chiffre et un caractères spéciale.
-De plus, ces Mots de passe devront être chiffré. Pour empêcher le brute force sur les connexions au compte utilisateur SIP on peut configurer Fail2Ban afin de banir les demandes de connexions suspectes.
+Les utilisateurs SIP devront posséder un mot de passe d'une longueur suffisante (Minimum : 12 caractères) et contenir au moins une lettre majuscule, un chiffre et un caractères spécial.
+De plus, ces Mots de passe devront être chiffrées. Pour empêcher le brute force sur les connexions au compte utilisateur SIP, on peut configurer Fail2Ban afin de bannir les demandes de connexions suspectes.
 
 # source
 
