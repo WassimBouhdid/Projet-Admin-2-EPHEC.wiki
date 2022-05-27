@@ -136,7 +136,7 @@ backend  = %(proftpd_backend)s
 
 Pour terminer la configuration de Fail2Ban, il nous reste plus qu'à relancer le service Fail2Ban avec la commande suivante : 
 
-systemctl restart fail2ban
+`systemctl restart fail2ban`
 
 ###  authentification par clef ssh [8]
 
