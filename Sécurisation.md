@@ -67,7 +67,8 @@ Nous devons ensuite aller modifier le fichier jail.local qui contient des param√
 port    = ssh
 enabled = true
 logpath = %(sshd_log)s
-backend = %(sshd_backend)s```
+backend = %(sshd_backend)s
+```
 
 Pour terminer la configuration de Fail2Ban, il nous reste plus qu'√† relancer le service Fail2Ban avec la commande suivante : 
 
