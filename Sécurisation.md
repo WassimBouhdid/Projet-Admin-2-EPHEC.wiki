@@ -54,7 +54,7 @@ ATTENTION : éviter d'utiliser des mots de passe usuels et d'utiliser le même m
 
 * Lancer Fail2ban
 
-`systemctl start fail2ban`
+` systemctl start fail2ban `
 
 Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. 
 
