@@ -42,6 +42,8 @@ La source la plus grande phishing et d'infections par des virus et des malwares 
 Les utilisateurs SIP devront posséder un mot de passe d'une longueur suffisante (Minimum : 12 caractères) et contenir au moins une lettre majuscule, un chiffre et un caractère spécial.
 De plus, ces Mots de passe devront être chiffrées. Pour empêcher le brute force sur les connexions au compte utilisateur SIP, on peut configurer Fail2Ban afin de bannir les demandes de connexions suspectes.
 
+##  Configuration de sécurité
+
 # source
 
 * [1] Robine, C. (2022, 24 février). VoIP et sécurité : les 5 bonnes pratiques à connaître | Aircall. Aircall Blog. Consulté le 20 mai 2022, à l’adresse https://aircall.io/fr/blog/voip-fr/voip-et-securite-les-5-bonnes-pratiques-a-connaitre/
