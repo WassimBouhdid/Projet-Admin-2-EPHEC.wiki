@@ -133,6 +133,20 @@ logpath  = %(proftpd_log)s
 backend  = %(proftpd_backend)s
 
 ```
+* Pour le service Asterisk: 
+
+```
+[asterisk]
+
+enabled = true
+port     = 5060,5061
+action   = %(banaction)s[name=%(__name__)s-tcp, port="%(port)s", protocol="tcp", chain="%(chain)s", actname=%(banact$
+           %(banaction)s[name=%(__name__)s-udp, port="%(port)s", protocol="udp", chain="%(chain)s", actname=%(banact$
+           %(mta)s-whois[name=%(__name__)s, dest="%(destemail)s"]
+logpath  = /var/log/asterisk/messages
+maxretry = 10
+
+```
 
 Pour terminer la configuration de Fail2Ban, il nous reste plus qu'à relancer le service Fail2Ban avec la commande suivante : 
 
