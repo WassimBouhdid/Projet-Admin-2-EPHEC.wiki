@@ -56,7 +56,8 @@ Lancer Fail2ban
 
 `systemctl start fail2ban`
 
-Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. En scrollant un peu, on peut apercevoir le service que l'on doit configurer qui est le service sshd. On peut alors y ajouter la ligne suivante :
+Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. 
+Pour configurer le service ssh on doit trouver les lignes de configurations de ssh dans le fichier jail.conf et y ajouter la ligne suivante :
 ```
 [sshd]
 
@@ -68,6 +69,68 @@ port    = ssh
 enabled = true
 logpath = %(sshd_log)s
 backend = %(sshd_backend)s
+```
+
+Pour le service Postfix : 
+
+```
+[postfix]
+# To use another modes set filter parameter "mode" in jail.local:
+enabled = true
+mode    = more
+port    = smtp,465,submission
+logpath = %(postfix_log)s
+backend = %(postfix_backend)s
+
+```
+
+Pour le service apache : 
+
+``` 
+[apache-badbots]
+# Ban hosts which agent identifies spammer robots crawling the web
+# for email addresses. The mail outputs are buffered.
+enabled = true
+port     = http,https
+logpath  = %(apache_access_log)s
+bantime  = 48h
+maxretry = 1
+```
+
+Pour le service nginx : 
+
+``` 
+[nginx-botsearch]
+enabled = true
+port     = http,https
+logpath  = %(nginx_error_log)s
+maxretry = 2
+```
+
+Pour le service dovecot: 
+
+``` 
+[apache-badbots]
+# Ban hosts which agent identifies spammer robots crawling the web
+# for email addresses. The mail outputs are buffered.
+enabled = true
+port     = http,https
+logpath  = %(apache_access_log)s
+bantime  = 48h
+maxretry = 1
+
+```
+
+Pour le service FTP: 
+
+``` 
+[proftpd]
+
+enabled = true
+port     = ftp,ftp-data,ftps,ftps-data
+logpath  = %(proftpd_log)s
+backend  = %(proftpd_backend)s
+
 ```
 
 Pour terminer la configuration de Fail2Ban, il nous reste plus qu'à relancer le service Fail2Ban avec la commande suivante : 
