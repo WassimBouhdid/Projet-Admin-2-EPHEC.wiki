@@ -162,7 +162,7 @@ Pour empêcher l'accès en root via ssh on doit aller dans le fichier etc/ssh/ss
 
 Relancer le service ssh
 
-systemctl restart sshd
+`systemctl restart sshd`
 
 ###  Configuration d'un firewall via iptables [5]
 
