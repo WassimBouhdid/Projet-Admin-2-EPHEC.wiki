@@ -6,13 +6,13 @@
 
 Les attaques via brute force sont des attaques de piratage qui sont utilisé afin de forcer les accès sécurisés par un mot de passe. Pour ce faire, la méthode brute force consiste à réaliser de nombreuses tentative de connexion avec des mots de passe différent jusqu'à arriver au bon.
 
-###  connexion d'un individu inconnu et malveillant
+###  Connexion d'un individu inconnu et malveillant
 
-Une utilisateur malveillant accédant au compte root possède les droit sur tout le système ce qui est bien sur catastrophique.
+Un utilisateur malveillant accédant au compte root possède les droit sur tout le système ce qui est bien sur catastrophique.
 
 ###  Mise à jour non effectué
 
-Les mises à jour sont très importantes pour régler des faille de sécurité dans le système. Si on ne les fait pas alors ces failles persistes et des individus malintentionné pourrait en profiter. 
+Les mises à jour sont très importantes pour régler des failles de sécurité dans le système. Si on ne les fait pas alors ces failles persistes et des individus malintentionné pourrait en profiter. 
 
 ###  DDos
 
@@ -38,7 +38,7 @@ ATTENTION : éviter d'utiliser des mots de passe usuels et d'utiliser le même m
 
 ##  Choix des contre-mesures et justification. 
 
-* [7] Configuration Fail2Ban : Fail2Ban cherche des tentatives répétées de connexions et banni la source de ces connexions. Cela permet donc de nous protéger des assauts de bots qui essaye de se connecter à notre vps
+* [7] Configuration Fail2Ban : Fail2Ban cherche des tentatives répétées de connexions et bannies la source de ces connexions. Cela permet donc de nous protéger des assauts de bots qui essayent de se connecter à notre vps
 * [5] Configuration d'un pare-feu iptables : Il s'agit  d'une interface en ligne de commande permettant de configurer Netfilter. Netfilter est un module disponible sur toutes les distribution Linux qui a une fonction pare-feu. Un pare-feu est un outil réseaux permettant de contrôler le trafic entrant et sortant d'un réseau et qui décide de bloquer ou de d'accepter certains trafic à l'aide de règle de sécurité.
 * Authentification par clefs [8]
 * Mots de passe fort
@@ -56,7 +56,7 @@ Lancer Fail2ban
 
 `systemctl start fail2ban`
 
-Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. En scrollant un peu on peut apercevoir le service que l'on doit configurer qui est le service sshd. On peut alors y ajouter la ligne suivante :
+Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. En scrollant un peu, on peut apercevoir le service que l'on doit configurer qui est le service sshd. On peut alors y ajouter la ligne suivante :
 
 ` enabled = true `
 
@@ -66,7 +66,7 @@ systemctl restart fail2ban
 
 ###  authentification par clef ssh [8]
 
-Sur Windows on peut installer l'outil Puttygen qui permet de créer une paire de clefs et sur Linux on peut utiliser la commande `ssh-keygen -t rsa`
+Sur Windows, on peut installer l'outil Puttygen qui permet de créer une paire de clefs et sur Linux, on peut utiliser la commande `ssh-keygen -t rsa`
 
 Les clefs public doivent être déposées dans le fichier ./ssh/authorized_keys
 
@@ -74,7 +74,7 @@ Les clefs public doivent être déposées dans le fichier ./ssh/authorized_keys
 
 Si on utilise PuTTY pour se connecter en SSH au vps on devra insérer la clef privée dans la catégorie : connection/SSH/auth
 
-###  mot de passe à force haute (longueur: 16,lettre + chiffre + caractères spéciaux)
+###  Mot de passe à force haute (longueur: 16, lettre + chiffre + caractères spéciaux)
 
 Pour changer son mot de passe, on peut utiliser : 
 
@@ -94,7 +94,7 @@ systemctl restart sshd
 
 On va surtout contrôler le trafic entrant.
 
-Par exemple dans le cas du vps qui contient le service dns et mail on acceptera le trafic entrant du port 22 (afin de pouvoir se connecter en SSH),53 (pour le protocole dns) et 25 (pour le protocole smtp)
+Par exemple dans le cas du vps qui contient le service dns et mail on acceptera le trafic entrant du port 22 (afin de pouvoir se connecter en SSH), 53 (pour le protocole dns) et 25 (pour le protocole smtp)
 
 La commande qui permet le trafic entrant ou sortant d'un port :
  
