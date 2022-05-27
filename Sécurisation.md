@@ -94,11 +94,21 @@ systemctl restart sshd
 
 On va surtout contrôler le trafic entrant.
 
-Par exemple dans le cas du vps qui contient le service dns et mail on acceptera le trafic entrant du port 22 (afin de pouvoir se connecter en SSH), 53 (pour le protocole dns) et 25 (pour le protocole smtp)
-
 La commande qui permet le trafic entrant ou sortant d'un port :
  
 `iptables -A [FLUX] -p [tcp/udp] --dport [numéro de port] -j [ACCEPT/DROP]`
+
+Par exemple dans le cas du vps qui contient le service dns et mail on acceptera le trafic entrant du port 22 (afin de pouvoir se connecter en SSH), 53 (pour le protocole dns) et 25 (pour le protocole smtp)
+
+`iptables -A INPUT -p tcp --dport 53 -j accept`
+`iptables -A INPUT -p udp--dport 53 -j accept`
+`iptables -A OUTPUT -p tcp --dport 53 -j accept`
+`iptables -A OUTPUT -p udp--dport 53 -j accept`
+
+`iptables -A INPUT -p tcp --dport 25-j accept`
+`iptables -A INPUT -p udp--dport 25-j accept`
+`iptables -A OUTPUT -p tcp --dport 25-j accept`
+`iptables -A OUTPUT -p udp--dport 25-j accept`
 
 Après avoir configuré tout les trafics entrant qui seront accepté, il faut refermer les autres entrée via la commande : 
 
