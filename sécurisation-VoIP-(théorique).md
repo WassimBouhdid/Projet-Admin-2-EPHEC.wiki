@@ -39,7 +39,7 @@ La source la plus grande phishing et d'infections par des virus et des malwares 
 
 ### Sécurisation des comptes SIP  
 
-Les utilisateurs SIP devront posséder un mot de passe d'une longueur suffisante (Minimum : 12 caractères) et contenir au moins une lettre majuscule, un chiffre et un caractères spécial.
+Les utilisateurs SIP devront posséder un mot de passe d'une longueur suffisante (Minimum : 12 caractères) et contenir au moins une lettre majuscule, un chiffre et un caractère spécial.
 De plus, ces Mots de passe devront être chiffrées. Pour empêcher le brute force sur les connexions au compte utilisateur SIP, on peut configurer Fail2Ban afin de bannir les demandes de connexions suspectes.
 
 # source
