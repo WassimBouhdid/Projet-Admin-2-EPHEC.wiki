@@ -4,68 +4,69 @@
 
 Le cache poisonning et spoofing permet à des hackers d'acheminer les utilisateurs souhaitant aller sur un site vers un faux site. 
 
-Ce risque peut causer le fait que l'utilisateur ne sera pas correctement rediriger vers le bon site mais aussi du phishing ( récupération de données personnel )si l'utilisateur intéragit avec ce site frauduleux.
+Ce risque peut causer le fait que l'utilisateur ne sera pas correctement redirigé vers le bon site, mais aussi du phishing (récupération de données personnelles)si l'utilisateur interagit avec ce site frauduleux.
 
 ## Attaque par amplification DNS
 
-les attaque par amplification DNS renforce les attaques de déni deservice distribuées(DDoS).
+les attaques par amplification DNS renforcent les attaques de déni de service distribuées (DDoS).
 
-Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur infectés par un logiciels afin d'envoyer une grandes quantités de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
+Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs infectés par un logiciel afin d'envoyer une grande quantité de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
 
-Pour réaliser des attaques DDoS on utilise un botnet mais dans ce cas la le botnet ne va pas prendre la victime directement pour cible mais il va envoyer ses requête vers d'autre systèmes et services.
+Pour réaliser des attaques DDoS, on utilise un botnet, mais dans ce cas-là le botnet ne va pas prendre la victime directement pour cible, mais il va envoyer ses requêtes vers d'autres systèmes et services.
 En répondant, ces systèmes et services vont envoyer du trafic encore plus important vers la victime.
 La victime sera alors plus gravement touchée. 
 
 ## Attaque DDoS
 
-Une attaque DDoS est une attaque dans laquelle utilise un réseaux d'ordinateur infectés par un logiciels afin d'envoyer une grandes quantités de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
+Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs infectés par un logiciel afin d'envoyer une grande quantité de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
 
 #  Contre-mesures contrant les risques identifiés [3] [4]
 
-## contre-mesures global
+## Contre-mesures globale
 
-* mettre à jour régulièrement Bind
+* Mettre à jour régulièrement Bind
 
 ## DNS Cache Poisoning et spoofing
 
-* mettre à jour régulièrement le service et dans notre cas Bind9
+* Mettre à jour régulièrement le service et dans notre cas Bind9
 * La diminution des TTL
-* suppression régulière des caches DNS
-*  configuration de DNSSEC
+* Suppression régulière des caches DNS
+* Configuration de DNSSEC
 
 ## Attaque par amplification DNS
 
-* configuration d'un firewall permettant de reconnaitre les attaques DDoS
-* hébergerle service sur plusieurs serveurs et faire du node balancing comme ça si un serveur est surchargé un autre peut prendre le relai (redondance)
+* Configuration d'un firewall permettant de reconnaitre les attaques DDoS
+* Héberger le service sur plusieurs serveurs et faire du node balancing comme ça si un serveur est surchargé un autre peut prendre le relai (redondance)
 
 ## Attaque DDoS
 
-* filtrage anti-DDoS
+* Filtrage anti-DDoS
 * DNSSEC
 
 #  Choix des contre-mesures et justification.
 
-## Sécurisation du VPS
+## Sécurisation des VPS
 
 * Fail2ban [6]
-* Authetification par clef ssh [7]
-* mettre à jour régulièrement le contenu du vps
+* Authentification par clef ssh [7]
+* Mettre à jour régulièrement le contenu du VPS
 
 ## sécurisation BIND9
 
-### dans le fichier named.conf
+### Dans le fichier named.conf
 
-* empêcher le transfert de zone
+* Empêcher le transfert de zone
 
 `allow-transfer { none; };`
-* empêcher la récursion
+
+* Empêcher la récursion
 
 `allow-recursion { none; };
  recursion no;`
 
 ## Configuration DNSSEC [5]
 
-1. Création de 2 cléfs grâce à dnssec-keygen:
+1. Création de 2 clés grâce à dnssec-keygen:
 ` dnssec-keygen -a RSASHA256 -b 2048 -f KSK mes-a1.ephec-ti.be`
 
 On peut renommer les fichiers généré en : 
@@ -83,22 +84,22 @@ On peut renommer les fichiers généré en :
 
 `dnssec-validation auto;`
 
-3. on inclue les 2 fichiers .key qui ont été créé dans le fichier de zone mes-a1.ephec-ti.be
+3. on inclut les 2 fichiers .key qui ont été créé dans le fichier de zone mes-a1.ephec-ti.be
 
 `$INCLUDE [nom de la clef ksk].key`
 `$INCLUDE [nom de la clef zsk].key`
 
-4. signez la zone dns
+4. Signez la zone DNS
 
  `dnssec-signzone -o [nom de la zone] -N INCREMENT -t -k [clefksk] db.l2-5.ephec-ti.be [clefzsk]`
 
-cette commande va créé un fichier qui sappelera "mes-a1.ephec-ti.be.signed".
+Cette commande va créer un fichier qui s'appellera "mes-a1.ephec-ti.be.signed".
 
-5. ajouter le fichier signé dans la cofiguration de zone dans le fichier named.conf
+5. Ajouter le fichier signé dans la configuration de zone dans le fichier named.conf
 
 file “mes-a1.ephec-ti.be.signed”;
 
-6. test grâce à dns lookup tools avec l'option DNSKEY (https://mxtoolbox.com/SuperTool.aspx)
+6. Test grâce à dns lookup tools avec l'option DNSKEY (https://mxtoolbox.com/SuperTool.aspx)
 
 ![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/images%20wiki/dnskey%20ok.PNG)
 
