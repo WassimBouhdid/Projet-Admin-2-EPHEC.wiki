@@ -48,16 +48,17 @@ ATTENTION : éviter d'utiliser des mots de passe usuels et d'utiliser le même m
 
 ###  Fail2ban [7]
 
-Installer Fail2ban
+* Installer Fail2ban
 
 ` sudo apt install fail2ban `
 
-Lancer Fail2ban
+* Lancer Fail2ban
 
 `systemctl start fail2ban`
 
 Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. 
-Pour configurer le service ssh on doit trouver les lignes de configurations de ssh dans le fichier jail.conf et y ajouter la ligne suivante :
+
+* Pour configurer le service ssh on doit trouver les lignes de configurations de ssh dans le fichier jail.conf et y ajouter la ligne suivante :
 ```
 [sshd]
 
@@ -71,7 +72,7 @@ logpath = %(sshd_log)s
 backend = %(sshd_backend)s
 ```
 
-Pour le service Postfix : 
+* Pour le service Postfix : 
 
 ```
 [postfix]
@@ -84,7 +85,7 @@ backend = %(postfix_backend)s
 
 ```
 
-Pour le service apache : 
+* Pour le service apache : 
 
 ``` 
 [apache-badbots]
@@ -97,7 +98,7 @@ bantime  = 48h
 maxretry = 1
 ```
 
-Pour le service nginx : 
+* Pour le service nginx : 
 
 ``` 
 [nginx-botsearch]
@@ -107,7 +108,7 @@ logpath  = %(nginx_error_log)s
 maxretry = 2
 ```
 
-Pour le service dovecot: 
+* Pour le service dovecot: 
 
 ``` 
 [apache-badbots]
@@ -121,7 +122,7 @@ maxretry = 1
 
 ```
 
-Pour le service FTP: 
+* Pour le service FTP: 
 
 ``` 
 [proftpd]
