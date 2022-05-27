@@ -57,8 +57,17 @@ Lancer Fail2ban
 `systemctl start fail2ban`
 
 Nous devons ensuite aller modifier le fichier jail.local qui contient des paramètres de configurations de "jail" pour beaucoup de service. En scrollant un peu, on peut apercevoir le service que l'on doit configurer qui est le service sshd. On peut alors y ajouter la ligne suivante :
+`
+[sshd]
 
-` enabled = true `
+# To use more aggressive sshd modes set filter parameter "mode" in jail.local:
+# normal (default), ddos, extra or aggressive (combines all).
+# See "tests/files/logs/sshd" or "filter.d/sshd.conf" for usage example and details.
+#mode   = normal
+port    = ssh
+enabled = true
+logpath = %(sshd_log)s
+backend = %(sshd_backend)s`
 
 Pour terminer la configuration de Fail2Ban, il nous reste plus qu'à relancer le service Fail2Ban avec la commande suivante : 
 
