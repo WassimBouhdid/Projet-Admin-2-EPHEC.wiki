@@ -66,7 +66,6 @@ set imap_pass = "toto"
 set folder = "imap://toto@mail.MES-A1.ephec-ti.be/"
 
 set editor = "nano"
-
 ```
 
 L'utilisateur pourra rentre utiliser l'interface mutt en lançant la commande suivante:
