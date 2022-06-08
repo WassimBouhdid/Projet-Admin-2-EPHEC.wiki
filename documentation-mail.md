@@ -4,7 +4,7 @@ On peut retrouver les fichiers de configuration : [[https://github.com/WassimBou
 
 Dans le dossier configFilesMail Dns on peut retrouver.
 
-* le fichier main.cf : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/MES-A1.ephec-ti.be
+* le fichier main.cf : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/Mail/configFilesMail/main.conf
 
 Il s'agit du fichier principal de configuration de postfix
 
