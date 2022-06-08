@@ -2,11 +2,11 @@
 
 On peut retrouver les fichiers de configuration : [[https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/tree/main/Mail ]]
 
-Dans le dossier configFiles Dns on peut retrouver.
+Dans le dossier configFilesMail Dns on peut retrouver.
 
 * le fichier main.cf : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/dns/configFilesDns/MES-A1.ephec-ti.be
 
-Il s'agit du fichier principale de configuration de postfix
+Il s'agit du fichier principal de configuration de postfix
 
 * Le fichier de configuration de Dovecot : https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/Mail/configFilesMail/dovecot.conf
 
@@ -14,32 +14,32 @@ Fichier principale de configuration de Dovecot
 
 Un dockerfile: https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/Mail/Dockerfile.dockerfile
 
-Dans le container tout les fichiers de configuration seront ajoutés dans le dossier etc/bind.
+Dans le container, tout les fichiers de configuration seront ajoutés dans le dossier etc/bind.
  
 # Maintenance
 
 ## commandes utiles
 
-installer Postfix.
+Installer Postfix.
 `apt-get install Postfix`
 
-lancer le service Postfix.
+Lancer le service Postfix.
 `postfix start`
 
-arrêter le service Postfix.
+Arrêter le service Postfix.
 `postfix stop`
 
-affichage du status du service Postfix.
+Affichage du status du service Postfix.
 `postfix status`
 
-lancer le service dovecot .
+Lancer le service dovecot .
 `service dovecot start`
 
 Arrêtez le service dovecot .
 
 `service dovecot stop`
 
-mettez à jour Dovecot.
+Mettez à jour Dovecot.
 
 ` apt-get update`
 ` apt-get upgrade Dovecot`
@@ -91,7 +91,7 @@ set folder = "imap://toto@mail.MES-A1.ephec-ti.be/"
 set editor = "nano"
 ```
 
-L'utilisateur pourra rentre utiliser l'interface mutt en lançant la commande suivante:
+L'utilisateur pourra rentre utiliser l'interface mutt en lançant la commande suivante :
 `mutt`
 
 ## supprimer un utilisateur
@@ -106,10 +106,10 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 * Les logs de Postfix qui se trouvent dans le dossier /var/log/postfix.log
 * Les logs de dovecotqui se trouvent dans le dossier /var/log/dovecot.log
-* Netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute. (apt install net-tools)
+* Netstat : affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute. (apt install net-tools)
 * ps -A: Affichage des processus qui tournent sur la machine.
 * postfix check : Permet de vérifier la configuration des fichiers de postfix.
-* nmap : Permet d'identifier et lister les ports ouverts.
+* nmap : Permet d'identifier et de lister les ports ouverts.
 * mailutils (apt install mailutils )
 * la commande mail qui permet l'envoie de mail simple afin de tester les envoies
 * telnet (apt install telnet)
@@ -129,5 +129,6 @@ pour lancer tcpdump.
 
 ## Erreurs fréquentes
 
-- Oubli de mettre un point à la fin de chaque FQDN -> cause une répétition du nom de domaine à la fin du FQDN erroné
-- Erreur délégation ( glue records ) -> bien s'assurer d'avoir ajouté la délégation dns au niveau du DNS parent via une glue records
+- Lorsqu'un utilisateur souhaite envoyer un mail depuis sont user unix vers une adresse mail extérieur le mail n'aboutit pas et dans les logs, on peut voir la ligne suivante : 
+
+- Lorsqu'un utilisateur envoyé un mail depuis une adresse externe au domaine vers une adresse interne au domaine, il recevra un mail de Microsoft lui disant que le serveur mail.MES-A1.ephec-ti.be refuse l'envoi du mail.
