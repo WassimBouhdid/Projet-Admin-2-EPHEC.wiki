@@ -32,6 +32,18 @@ arrêter le service Postfix.
 affichage du status du service Postfix.
 `postfix status`
 
+lancer le service dovecot .
+`service dovecot start`
+
+Arrêtez le service dovecot .
+
+`service dovecot stop`
+
+mettez à jour Dovecot.
+
+` apt-get update`
+` apt-get upgrade Dovecot`
+
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
 Arrêtez le service Postfix.
@@ -42,6 +54,17 @@ mettez à jour Postfix.
 
 ` apt-get update`
 ` apt-get upgrade Postfix`
+
+Arrêtez le service dovecot .
+
+`service dovecot stop`
+
+mettez à jour Dovecot.
+
+` apt-get update`
+` apt-get upgrade Dovecot`
+
+
 
 # ajouter/supprimer/modifier
 
@@ -82,6 +105,7 @@ L'utilisateur pourra rentre utiliser l'interface mutt en lançant la commande su
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
 * Les logs de Postfix qui se trouvent dans le dossier /var/log/postfix.log
+* Les logs de dovecotqui se trouvent dans le dossier /var/log/dovecot.log
 * Netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute. (apt install net-tools)
 * ps -A: Affichage des processus qui tournent sur la machine.
 * postfix check : Permet de vérifier la configuration des fichiers de postfix.
