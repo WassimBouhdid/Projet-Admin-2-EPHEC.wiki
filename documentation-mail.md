@@ -68,7 +68,7 @@ mettez à jour Dovecot.
 
 # ajouter/supprimer/modifier
 
-## Ajouter un utilisateur
+## Ajouter un utilisateur sur un post client
 
 ` adduser [nom de l'utilisateur] `
 
@@ -77,16 +77,16 @@ ajouter dans le dossier /home/[nom de l'utilisateur] un fichier .muttrc dans leq
 exemple : 
 
 ``` 
-set from="toto@MES-A1.ephec-ti.be"
+set from="[username]@MES-A1.ephec-ti.be"
 set ssl_starttls=no
 set ssl_force_tls=no
 set smtp_url = "smtp://mail.MES-A1.ephec-ti.be:25"
 
 # Imap settings
-set spoolfile="imap://toto@MES-A1.ephec-ti.be/"
-set imap_user = "toto@MES-A1.ephec-ti.be"
-set imap_pass = "toto"
-set folder = "imap://toto@mail.MES-A1.ephec-ti.be/"
+set spoolfile="imap://[username]@MES-A1.ephec-ti.be/"
+set imap_user = "[username]@MES-A1.ephec-ti.be"
+set imap_pass = "[password]"
+set folder = "imap://[username]@mail.MES-A1.ephec-ti.be/"
 
 set editor = "nano"
 ```
@@ -129,6 +129,32 @@ pour lancer tcpdump.
 
 ## Erreurs fréquentes
 
-- Lorsqu'un utilisateur souhaite envoyer un mail depuis sont user unix vers une adresse mail extérieur le mail n'aboutit pas et dans les logs, on peut voir la ligne suivante : 
+* Erreur 1:
 
-- Lorsqu'un utilisateur envoyé un mail depuis une adresse externe au domaine vers une adresse interne au domaine, il recevra un mail de Microsoft lui disant que le serveur mail.MES-A1.ephec-ti.be refuse l'envoi du mail.
+symptômes :  
+
+Lorsque vous envoyé un mail vers une adresse mail microsoft ( @outlook, @hotmail,ect ) ou vers une adresse google mail ( @gmail ) vous recevez dans vos logs postfix un message disant que les mx de google et microsoft refuse la réception du mail car l'adresse ip de votre vps se trouve dans la blacklist de spamaus.
+
+explication :
+
+Il est bien sur normal que des entreprises aussi grandes que Google et Microsoft protège leur serveur mail avec des blacklists. Ils ne laissent pas n'importe qui utiliser leurs serveurs. Lorsque vous envoyez des emails vers des adresses mails Google ou Microsoft il se peut qu'ils ajoutent votre adresse ip à leur blacklist.
+
+solution :  
+
+Pour réglé le problème, il faut se diriger sur le site de spamaus. A l'url : https://check.spamhaus.org/
+Ensuite, Il faut entrer dans le formulaire l'adresse ip de votre vps blacklisté et suivez les consignes afin de l'enlever de la blacklist. 
+Après avoir suivis toutes les étapes, vous recevrez peu de temps après une réponse à votre ticket. Si elle est positive, attendez quelque dizaines minutes et vous pourrez envoyez des mails depuis votre domaine vers une adresse mail google et Microsoft.
+
+* Erreur 2:
+
+symptômes :  
+
+Lorsque vous envoyer un email depuis une adresse mail personnel vers un utilisateur du domaine, vous recevez en retour un mail de Microsoft ou de Google vous disant que le serveur SMTP refuse votre mail.
+
+explication :
+
+Il s'agit d'une erreur de configuration postfix. 
+
+solution :  
+
+Pour réglé le problème il faut bien ajouter la liste des adresse IP que Postfix va accepter
